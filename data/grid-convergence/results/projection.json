@@ -1,0 +1,49 @@
+{
+  "projection": [
+    {
+      "A": 1.5,
+      "depth": 0.1,
+      "constant_error": 3.566036355096003e-13,
+      "odd_half_error": 6.661338147750939e-16,
+      "bulk_odd_error": 6.667026085039671e-16
+    },
+    {
+      "A": 1.5,
+      "depth": 0.4,
+      "constant_error": 4.6629367034256575e-15,
+      "odd_half_error": 6.661338147750939e-16,
+      "bulk_odd_error": 6.667026085039671e-16
+    },
+    {
+      "A": 2.5,
+      "depth": 0.1,
+      "constant_error": 4.618527782440651e-13,
+      "odd_half_error": 2.1094237467877974e-15,
+      "bulk_odd_error": 2.157534647274663e-15
+    },
+    {
+      "A": 2.5,
+      "depth": 0.4,
+      "constant_error": 6.439293542825908e-15,
+      "odd_half_error": 2.1094237467877974e-15,
+      "bulk_odd_error": 2.157534647274663e-15
+    },
+    {
+      "A": 4.5,
+      "depth": 0.1,
+      "constant_error": 6.150635556423367e-13,
+      "odd_half_error": 2.4424906541753444e-15,
+      "bulk_odd_error": 2.2683357825263074e-15
+    },
+    {
+      "A": 4.5,
+      "depth": 0.4,
+      "constant_error": 1.2212453270876722e-15,
+      "odd_half_error": 2.4424906541753444e-15,
+      "bulk_odd_error": 2.2683357825263074e-15
+    }
+  ],
+  "lag": 12.780000000000001,
+  "numerical_lag": 12.780000002481493,
+  "amplitude_error": 0.0
+}

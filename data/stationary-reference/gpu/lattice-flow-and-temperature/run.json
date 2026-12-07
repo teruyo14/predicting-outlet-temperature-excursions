@@ -1,0 +1,27 @@
+{
+  "mode": "FULL",
+  "backend": "cuda",
+  "hash": "163da856008c",
+  "momentum_cases": 42,
+  "thermal_cases": 24,
+  "matched_flow_points": 4,
+  "scipy": "1.16.3",
+  "numpy": "2.4.6",
+  "python": "3.13.16",
+  "device": "NVIDIA L4",
+  "cupy": "14.0.1",
+  "driver": 13000,
+  "runtime": 13000,
+  "parity": {
+    "q19_population_error": 2.220446049250313e-16,
+    "q27_population_error": 2.220446049250313e-16,
+    "two_wall_upwind_cpu_gpu_error": 1.3877787807814457e-16,
+    "two_wall_centered_cpu_gpu_error": 2.220446049250313e-16,
+    "explicit_cpu_gpu_abs_error": 9.43689570931383e-16,
+    "explicit_vs_implicit_rel_error": 0.0060740110976552,
+    "smoke_density_error": 1.9462209621678994e-13
+  },
+  "twin_thermal_cases": 58,
+  "total_thermal_cases": 91,
+  "cpu_absolute_spec": 0.6070689677136517
+}

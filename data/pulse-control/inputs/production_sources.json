@@ -1,0 +1,18 @@
+[
+  {
+    "notebook": "PRFluids_Delay_GPU_Production.ipynb",
+    "notebook_sha256": "14a1302fb6c1c56e64d392ccecade66e017d51416f40596a8dcdd659bd53a02f",
+    "embedded_driver": "delay_cuda.py",
+    "driver_sha256": "969754ba8ec57c501a0a0e153709defb6a780ec1621faa79ae1cad8caba5e8b9",
+    "results": "PRFluids_Delay_GPU_results.zip",
+    "results_sha256": "8350b495f571d29fe533ed519ae69e77a3ee466e1f1dd4991556b250a9422705"
+  },
+  {
+    "notebook": "PRFluids_LongInterval_GPU_Production.ipynb",
+    "notebook_sha256": "6cd14d07e403c39b0d64979900613f6663d073e97efde789d0b645d682a4d76a",
+    "embedded_driver": "boundary_cuda.py",
+    "driver_sha256": "750ed9cbe2eab6630fec214cd1d51ecd799a7abb42c1d7e01a42f33a2dbdf990",
+    "results": "PRFluids_LongInterval_GPU_results.zip",
+    "results_sha256": "e430955daba86005e9c6c9c1291fb861d0409b8b08b782787924b05c58ce8dbb"
+  }
+]

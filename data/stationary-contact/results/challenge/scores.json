@@ -1,0 +1,68 @@
+{
+  "lock": "6b7e1266c112c1f06451cda6939b85c0ccdfb30499e4e9c887d7b477a6165349",
+  "n": 16,
+  "positive": 8,
+  "max_horizon_change": 0.0,
+  "tp": {
+    "medium": {
+      "coupled": 0.0005615606636371062,
+      "lowpass": 0.14219820266670466,
+      "perfect": 0.12471543348782524,
+      "coupled_wins_vs_lowpass": 8,
+      "lowpass_wins_vs_perfect": 4
+    },
+    "fine": {
+      "coupled": 0.0005173614326241527,
+      "lowpass": 0.14205771722937952,
+      "perfect": 0.12485591892515038,
+      "coupled_wins_vs_lowpass": 8,
+      "lowpass_wins_vs_perfect": 4
+    }
+  },
+  "lag": {
+    "medium": {
+      "coupled": 0.00901123966187635,
+      "lowpass": 0.1590536582514474,
+      "perfect": 0.09254781505095822,
+      "coupled_wins_vs_lowpass": 8,
+      "lowpass_wins_vs_perfect": 4
+    },
+    "fine": {
+      "coupled": 0.0067952259736917126,
+      "lowpass": 0.16126967193963204,
+      "perfect": 0.09105623633131169,
+      "coupled_wins_vs_lowpass": 8,
+      "lowpass_wins_vs_perfect": 4
+    }
+  },
+  "P": {
+    "medium": {
+      "coupled": 0.6653418459275336,
+      "lowpass": 8.771043460147784,
+      "perfect": 57.508489542680095,
+      "coupled_wins_vs_lowpass": 8,
+      "lowpass_wins_vs_perfect": 8
+    },
+    "fine": {
+      "coupled": 0.5220156005058176,
+      "lowpass": 8.616626088078524,
+      "perfect": 57.284884715992575,
+      "coupled_wins_vs_lowpass": 8,
+      "lowpass_wins_vs_perfect": 8
+    }
+  },
+  "gaps": {
+    "coupled": {
+      "mae": 0.0005371667303218919,
+      "correct": 4
+    },
+    "lowpass": {
+      "mae": 0.005977629998694223,
+      "correct": 4
+    },
+    "perfect": {
+      "mae": 0.003696747124495192,
+      "correct": 4
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "primary": {
+    "n": 32,
+    "within_one": 31,
+    "max_time_error": 0.296875,
+    "order_hits": 16,
+    "n_pairs": 16,
+    "min_gap": 0.03125,
+    "max_gap": 0.5625,
+    "max_gap_error": 0.28125
+  },
+  "all": {
+    "n": 128,
+    "within_one": 127,
+    "max_time_error": 0.296875,
+    "order_hits": 64,
+    "n_pairs": 64,
+    "min_gap": 0.015625,
+    "max_gap": 0.5625,
+    "max_gap_error": 0.28125
+  }
+}

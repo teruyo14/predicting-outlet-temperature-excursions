@@ -1,0 +1,72 @@
+{
+  "studies": {
+    "sinusoidal-flow": {
+      "scoring_program": "revision73/analysis/analyze.py",
+      "locked_forecast": "revision72/release/R72_Colab_Inputs.zip",
+      "direct_histories": "revision73/analysis/Rotating_Duct_R72_GPU_Results.zip",
+      "notebook": "notebooks/R72_Unsteady_Rotating_Duct_Colab.ipynb"
+    },
+    "pressure-harmonics": {
+      "scoring_program": "revision75/analysis/rescore.py",
+      "locked_forecast": "revision75/analysis/R74_Colab_Inputs.zip",
+      "direct_histories": "revision75/analysis/Rotating_Duct_R74_GPU_Results.zip",
+      "notebook": "notebooks/R74_Rotating_Duct_12800_Colab.ipynb"
+    },
+    "pulsating-contact": {
+      "scoring_program": "revision80/analysis/rescore.py",
+      "locked_forecast": "revision80/analysis/R80_Conjugate_Pulsation_Inputs.zip",
+      "direct_histories": "revision80/analysis/R80_Conjugate_Pulsation_Results.zip",
+      "notebook": "notebooks/R80_Conjugate_Pulsation.ipynb"
+    }
+  },
+  "independent_cpu_reference": "revision75/analysis/R74_CPU_reference.zip",
+  "stationary_directory": "revision68/build/original",
+  "field_figures": {
+    "2": [
+      "extended/transport41",
+      "figures_delay",
+      "ports"
+    ],
+    "3": [
+      "plot",
+      "figures",
+      "rotation"
+    ],
+    "S3": [
+      "plot",
+      "figures",
+      "fields"
+    ],
+    "S4": [
+      "extended/transport41",
+      "figures_delay",
+      "actuator"
+    ],
+    "S6": [
+      "base/plots",
+      "momentum",
+      "mac_figure"
+    ],
+    "S11": [
+      "plot",
+      "figures",
+      "intervention"
+    ],
+    "S12": [
+      "extended/transport41",
+      "govern51.figures",
+      "summary"
+    ]
+  },
+  "mesh_plot": "revision68/experiment/code/mesh_figure.py",
+  "stationary_gpu_return": "PRFluids_Transport_GPU_Results.zip",
+  "plot_archives": [
+    "revision66/experiment/inputs/PRFluids_Transport_GPU_Results.zip",
+    "revision68/build/original/base/gpu/PRFluids_LongInterval_GPU_results.zip",
+    "revision68/build/original/extended/transport41/long53/PRFluids_LongInterval_GPU_results.zip",
+    "revision68/build/original/transport-gpu/PRFluids_Transport_GPU_Results.zip",
+    "revision75/analysis/R74_CPU_reference.zip",
+    "revision75/analysis/R74_Colab_Inputs.zip",
+    "revision75/analysis/Rotating_Duct_R74_GPU_Results.zip"
+  ]
+}

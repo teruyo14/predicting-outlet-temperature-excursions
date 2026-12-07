@@ -1,0 +1,66 @@
+family,example_path,array_key,dtype,shape,fortran_order
+Stationary velocity,data/stationary-reference/momentum-verification/histories/mac_h64_r-4.npz,u,<f8,"(3, 192, 64)",False
+Stationary velocity,data/stationary-reference/momentum-verification/histories/mac_h64_r-4.npz,checks,<U119,(),False
+Spatial section,data/stationary-transport/fields/R-4.npz,half_field,<f4,"(72, 80, 192)",False
+Spatial section,data/stationary-transport/fields/R-4.npz,outlet_face,<f8,"(72, 80)",False
+Spatial section,data/stationary-transport/fields/R-4.npz,weights,<f8,"(72, 80)",False
+Spatial section,data/stationary-transport/fields/R-4.npz,Y,<f8,(),False
+Spatial section,data/stationary-transport/fields/R-4.npz,time,<f8,(),False
+Spatial section,data/stationary-transport/fields/R-4.npz,ns,<i8,(),False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,time,<f8,"(961,)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,y,<f8,"(961, 4)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,pred,<f8,"(961, 4)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,lags,<f8,"(3,)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,field_indices,<i8,"(2,)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,peaks,<f8,"(4,)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,weights,<f8,"(32, 16)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,steps,<i8,(),False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,energy_error,<f8,(),False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,field_61,<f4,"(64, 32, 18)",False
+Heat and reversal fields,data/stationary-transients/results/delay/physical_direct.npz,field_170,<f4,"(64, 32, 18)",False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,time,<f8,"(1601,)",False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,g,<f8,"(1601,)",False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,peak,<f8,(),False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,sampled,<f8,(),False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,end_ratio,<f8,(),False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,extended,|b1,(),False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,div,<f8,(),False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,lock,<U64,(),False
+Width-transfer histories,data/duct-width/results/heat/A1.5_R+4_S+4_coarse.npz,seconds,<f8,(),False
+Contact response,data/stationary-contact/results/direct/A1.75_Re15_R+4_rc0.1_coarse_full.npz,t,<f8,"(721,)",False
+Contact response,data/stationary-contact/results/direct/A1.75_Re15_R+4_rc0.1_coarse_full.npz,y,<f8,"(721,)",False
+Contact response,data/stationary-contact/results/direct/A1.75_Re15_R+4_rc0.1_coarse_full.npz,lock,<U64,(),False
+Contact response,data/stationary-contact/results/direct/A1.75_Re15_R+4_rc0.1_coarse_full.npz,lag,<f8,(),False
+Contact response,data/stationary-contact/results/direct/A1.75_Re15_R+4_rc0.1_coarse_full.npz,div,<f8,(),False
+Locked velocity orbit,data/pressure-harmonics/production/cache/A2_P1_Re15_E20_H0_R+4/orbits/A2_P1_R+4_h16_n64.npz,u,<f8,"(64, 32, 16)",False
+Locked velocity orbit,data/pressure-harmonics/production/cache/A2_P1_Re15_E20_H0_R+4/orbits/A2_P1_R+4_h16_n64.npz,v,<f8,"(64, 32, 15)",False
+Locked velocity orbit,data/pressure-harmonics/production/cache/A2_P1_Re15_E20_H0_R+4/orbits/A2_P1_R+4_h16_n64.npz,w,<f8,"(64, 31, 16)",False
+Locked velocity orbit,data/pressure-harmonics/production/cache/A2_P1_Re15_E20_H0_R+4/orbits/A2_P1_R+4_h16_n64.npz,meta,<U133,(),False
+Paired fine rerun,data/pulsating-contact/analysis/posthoc_fine.npz,t,<f8,"(385,)",False
+Paired fine rerun,data/pulsating-contact/analysis/posthoc_fine.npz,rc0,<f8,"(385,)",False
+Paired fine rerun,data/pulsating-contact/analysis/posthoc_fine.npz,rc025,<f8,"(385,)",False
+R72 direct,data/sinusoidal-flow/analysis/direct-responses.zip!reference/gpu32/A2_P1_R+4.npz,steps,<f8,"(16, 193)",False
+R72 direct,data/sinusoidal-flow/analysis/direct-responses.zip!reference/gpu32/A2_P1_R+4.npz,starts,<i8,"(16,)",False
+R72 direct,data/sinusoidal-flow/analysis/direct-responses.zip!reference/gpu32/A2_P1_R+4.npz,returns,<f8,"(16, 193)",False
+R72 direct,data/sinusoidal-flow/analysis/direct-responses.zip!reference/gpu32/A2_P1_R+4.npz,lock,<U64,(),False
+R72 locked,data/sinusoidal-flow/production/results/prediction/A2_P1_R+4.npz,steps,<f8,"(16, 193)",False
+R72 locked,data/sinusoidal-flow/production/results/prediction/A2_P1_R+4.npz,phase,<f8,"(16, 9, 193)",False
+R72 locked,data/sinusoidal-flow/production/results/prediction/A2_P1_R+4.npz,shift,<f8,"(16, 9, 193)",False
+R72 locked,data/sinusoidal-flow/production/results/prediction/A2_P1_R+4.npz,mean,<f8,"(16, 9, 193)",False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,run,<U64,(),False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,grid,<U5,(),False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,case,<U21,(),False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,phase,<i8,(),False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,y,<f8,"(10, 193)",False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,native,<f8,"(0,)",False
+R74 direct,data/pressure-harmonics/analysis/direct-responses.zip!raw/gpu32/A2_P1_Re15_E20_H0_R+4/phase00.npz,sha,<U64,(),False
+R74 locked,data/pressure-harmonics/inputs/forecasts/A2_P1_Re15_E20_H0_R+4.npz,phase,<f8,"(16, 193)",False
+R74 locked,data/pressure-harmonics/inputs/forecasts/A2_P1_Re15_E20_H0_R+4.npz,discharge,<f8,"(16, 193)",False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,run,<U64,(),False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,grid,<U5,(),False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,case,<U26,(),False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,phase,<i8,(),False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,y,<f8,"(10, 385)",False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,native,<f8,"(0,)",False
+R80 direct,data/pulsating-contact/analysis/direct-responses/raw/gpu32/A2_P1_pulse_R+4_C040_RC000/phase00.npz,sha,<U64,(),False
+R80 locked,data/pulsating-contact/inputs/forecasts/A2_P1_pulse_R+4_C040_RC000.npz,steps,<f8,"(16, 385)",False

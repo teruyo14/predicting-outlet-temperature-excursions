@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "R": -4,
+      "file": "R-4.npz",
+      "sha": "2e3ae3ceb83dff8f6c089edd0785acd4e4ad44844bdb7e6bcc45f70038fb70d1",
+      "P": 0.3308279776317845,
+      "pure": 0.3306164846289788,
+      "gain": 1.000639692854526,
+      "weights": [
+        0.9991772827799204,
+        -0.040555610913101385
+      ],
+      "lag": 0.753125,
+      "angle_deg": -2.3243027905065388,
+      "exceed_intervals_rad": [
+        [
+          0.0,
+          0.830323985669557
+        ],
+        [
+          2.1410454989566565,
+          3.141592653589793
+        ]
+      ]
+    },
+    {
+      "R": 4,
+      "file": "R+4.npz",
+      "sha": "e2e0495804010138d32dfcf19488102019ccbc562c93ed577e99c94d54d285fc",
+      "P": 0.33085960658612795,
+      "pure": 0.329451386889025,
+      "gain": 1.004274438515499,
+      "weights": [
+        0.9946601916095023,
+        -0.10320418221830224
+      ],
+      "lag": 0.828125,
+      "angle_deg": -5.92371165585691,
+      "exceed_intervals_rad": [
+        [
+          0.0,
+          0.7825506001937322
+        ],
+        [
+          2.0718005116220484,
+          3.141592653589793
+        ]
+      ]
+    }
+  ],
+  "files": {
+    "optimal/protocol.md": "5e006af239b4e2aee6a8e28de06b187c401c7d88a487d36898315f8aef545507",
+    "optimal/optimal.py": "b8390850a816bec12e5149a01e5972ef1f23222194ff24ee469d32c9251b1ecc",
+    "near/results/lock.json": "2af67ae2aa8d09b9102e6929952c83e318cb86884c6cde3fc586a80232dc80c1",
+    "code/design.py": "da4a0eae28f38731c44d29978c50821f74e28cee2f633d8022be08a3a4e1d8d1",
+    "code/forecast.py": "7d7d07b3216b8f7ab61d58b31fbbb4a2948c3ebb86481a0bf0fbc5281334df7d",
+    "code/mac.py": "114d0724d91fd962d3d5dd9020be33cb77e7349726d9c9fe659da74b1bac68b6",
+    "code/reference.py": "1275d3b630ba93f7603d5b35e16d85f077935f42f9357edc145f0d9b77ae49fb",
+    "code/study.py": "4917f4e3463dcec80b4cbd82e1d261c72307a56d0fe0002ac81f43812c82d8fa",
+    "code/thermal.cpp": "c60520e4a50f21d92a30fb2ddd5a2ff1f84bf78d62bc5dd96c19f6c4837524df",
+    "results/flows/A2.5_Re10_R+4_h32.npz": "6923d0b5953275e5a4367d2f142261cf965c5f692648f46abbdf0978bd88b751",
+    "results/flows/A2.5_Re10_R+4_h48.npz": "ac15a5306831324a09a6f9f88965041c1a2fd539b1314cf81a113a294960ed0c",
+    "results/flows/A2.5_Re10_R-4_h32.npz": "9b60322cbeb8976d88be42b0ec7b9fa993f91020aded3568f5ee0c3ce0fd9016",
+    "results/flows/A2.5_Re10_R-4_h48.npz": "7b3cc919208986d62407afe0fefd13a00eed60c2b65e325d312b2d0a80602d74"
+  }
+}

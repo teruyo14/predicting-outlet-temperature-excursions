@@ -1,0 +1,5 @@
+model,pairs,changed,unchanged,detected,false_alarms,both_lags_correct_when_changed,both_lags_correct,harmonic_hits,sine_hits
+discharge,512,109,403,93,20,88,471,486,494
+mean,512,109,403,0,0,0,56,71,69
+phase,512,109,403,96,17,91,477,493,493
+shift,512,109,403,54,171,9,127,196,183

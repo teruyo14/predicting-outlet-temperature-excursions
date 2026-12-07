@@ -1,0 +1,17 @@
+{
+  "source_sha256": "bdeb416e3b23a08afe4f33a76b3b76fff84e75175f61022a4d7bb8ad76f75711",
+  "step_histories": 366,
+  "direct_histories": 12,
+  "peak_and_width_root_max_abs_error": 5.551115123125783e-17,
+  "regimes": {
+    "persistent": 8,
+    "finite": 75,
+    "within": 97
+  },
+  "matched_classifications": 180,
+  "connected_late_agreements": 1260,
+  "strict_boundary_equalities": 0,
+  "halfstep_tests": 6,
+  "underestimates": 90,
+  "mixing_share": 0.031457251045536885
+}

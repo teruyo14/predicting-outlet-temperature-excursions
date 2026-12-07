@@ -1,0 +1,11 @@
+comparison,number_tested,parameters
+Stationary limit (3.1),180 heater and wall settings,"R=-4,0,4; c=0.3,0.9,1.5; K=5,10,20,40; five upstream heater fractions from 1/4 to 3/4."
+Peak ordering (3.2),"5 widths, then 3 more","W/H=1,1.5,2,4,6, then 1.25,2.5,8; reference width 3, Re_0=8, R=±4, c=0.3."
+"Flow and wall (3.2, 4.1)",40 signed settings,"W/H=1.5,4.5; Re_0=4,16; |R|=2,6; c=0.15,0.9. Four additional rotation pairs vary χ or K within the 40."
+Axial conduction and rank (4.1),"16 for the axial term, 16 for rank","Re_0=12, W/H=2.5,3.5, R=±3 at rank 32; Re_0=14, W/H=2,4, R=±5 at ranks 32 and 64. Both sets use splits 1/2 and 3/4. Set I: c=0.6 and K=10,40. Set II: c=0.4,1.1 and K=30."
+Stationary contact resistance (4.2),"24 settings, then 16 settings (8 with r_c>0)","Rank 48. Eight fields at c=0.8, r_c=0,0.10,0.50; four of those fields at c=0.4,1.2, r_c=0,0.25."
+Geometry and sensing (4.3),16 geometry settings plus sensor tests,"L/H=25,75; b_s=0.1,0.4; Pr=10,40; Re_0=10, R=±4. W/H=2.5, c=0.8, K=20, r_c=0."
+Sinusoidal forcing (5.1),8 periodic flows,"W/H=2,3; T/t_0=1,2; Re_0=12; R=±4; a=0.35, b=0."
+Pressure waveform (5.1),64 periodic flows (16 also refined),"W/H=2,4; T/t_0=1,2; Re_0=9,15; R=±4; a=0.20,0.45; b=0,0.35."
+Short-period transfer (5.1),48 periodic flows (24 also refined),"W/H=2,4; T/t_0=1/2,1/4,1/8; Re_0=9,15; R=±4; a=0.45; b=0,0.35; c=0.8; r_c=0.10."
+Contact in pulsating flow (5.2),"8 periodic and 4 steady fields, each with 6 walls","Re_0=15; W/H=2,4; R=±4; c=0.4,1.2; r_c=0,0.25,0.50. Periodic cases use a=0.45, b=0.35, T/t_0=1,2."

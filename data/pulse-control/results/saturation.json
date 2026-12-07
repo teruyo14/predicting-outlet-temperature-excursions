@@ -1,0 +1,17 @@
+{
+  "DC": {
+    "states": 1024,
+    "future_mass": 0.02316200399822803,
+    "mean_delta": 0.0007879351377926556,
+    "max_delta": 0.07964119935793945,
+    "fraction_over_point01": 0.01953125
+  },
+  "RC": {
+    "states": 1024,
+    "future_mass": 0.022904620107914567,
+    "mean_delta": 0.0005626665554174807,
+    "max_delta": 0.07247882760092128,
+    "fraction_over_point01": 0.0146484375
+  },
+  "projected_gradient_linf": 4.9960036108132044e-15
+}

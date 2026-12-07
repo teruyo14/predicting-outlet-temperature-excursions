@@ -1,0 +1,323 @@
+path (! separates an archive and member),number_of_columns,column_names_in_order
+data/duct-width/results/exchange.csv,11,A | physical_gap | transverse | axial | no_cross_gap | ax-4_sec-4 | ax-4_sec+0 | ax-4_sec+4 | ax+4_sec-4 | ax+4_sec+0 | ax+4_sec+4
+data/duct-width/results/extra_checks.csv,6,A | R | test | peak | terminal_fraction | max_after_2p5_fraction
+data/duct-width/results/flow_checks.csv,10,iterations | residual | div | update | aspect | rotation | h | Re0 | pressure | bulk
+data/duct-width/results/peak_grid_check.csv,9,panel | A | R | level | peak_time | sampled | peak_height | tail | extended
+data/duct-width/results/resolution_check.csv,7,A | R | bulk | mfpt | clock | primary | secondary
+data/duct-width/results/scores.csv,32,panel | A | tm | tp | observed | coarse | fine | tolerance | delta_mesh_change | resolved | primary | primary_minus | primary_plus | primary_err | primary_pass | primary_h48 | secondary | secondary_minus | secondary_plus | secondary_err | secondary_pass | secondary_h48 | carry | carry_minus | carry_plus | carry_err | carry_pass | equal | equal_minus | equal_plus | equal_err | equal_pass
+data/duct-width/study/reference_velocity_exchange.csv,9,grid | solid | axial_order | centered | sub | axial_sign | secondary_sign | p | tp
+data/figures/long_envelope.csv,3,grid | gap | M
+data/figures/material_phase_exception.csv,3,t | rc0 | rc025
+data/figures/material_phase_interaction.csv,4,phase | capacity | interaction | predicted
+data/figures/material_phase_pulse.csv,3,t | direct | projection
+data/figures/material_phase_retention.csv,6,phase | case | capacity | resistance | pulsatile_retained_fraction | steady_retained_fraction
+data/figures/selected_contrasts.csv,6,flux | group | against | difference | low | high
+data/figures/selected_costs.csv,4,flux | group | method | cost
+data/figures/timing.csv,15,grid | R | gap | off | peak_time | up | down | up_scaled | up_early | up_both | up_at_peak | down_fixed | min_lead | peak_only_lead | first_action
+data/flow-and-wall-transfer/results/audit.csv,18,case | sign | P | no_axial | rank32 | rank64 | lag | no_axial_lag | rank32_lag | rank64_lag | no_axial_tp | no_axial_tm | tp | tm | rank32_tp | rank32_tm | rank64_tp | rank64_tm
+data/flow-and-wall-transfer/results/bands.csv,5,case | sign | lag | forecast | direct
+data/flow-and-wall-transfer/results/capacity_pairs.csv,7,A | Re | R | clock_difference | time_shift | predicted_shift | P_shift
+data/flow-and-wall-transfer/results/cost.csv,9,case | sign | model_cpu_seconds | two_direct_cpu_seconds | ratio | model_wall_seconds | two_direct_wall_seconds | model_state_per_profile | direct_state_per_profile
+data/flow-and-wall-transfer/results/forced_native.csv,4,case | sign | half_sample | native_error
+data/flow-and-wall-transfer/results/forced_returns.csv,7,case | sign | rounded_lag | wave_error | direct_return_P | oracle | regret
+data/flow-and-wall-transfer/results/individual.csv,47,case | group | A | Re | R | c | K | alpha | clock | clock_h | t_full | split_tpos | split_tneg | lag | ceiling | weak | bilateral | regime | full_tail | split_tail | extended | t_full12 | split_tpos12 | split_tneg12 | lag12 | ceiling12 | regime12 | regret12 | full_nrmse12 | split_nrmse12 | tp12 | fp12 | fn12 | tn12 | t_full32 | split_tpos32 | split_tneg32 | lag32 | ceiling32 | regime32 | regret32 | full_nrmse32 | split_nrmse32 | tp32 | fp32 | fn32 | tn32
+data/flow-and-wall-transfer/results/mesh.csv,8,case | sign | profile | level | t_full_diff | lag_diff | P_rel_diff | change_regime
+data/flow-and-wall-transfer/results/pairs.csv,13,case | group | Re | A | r | c | K | t_full | clock | t_full12 | t_full32 | carry | tol
+data/flow-and-wall-transfer/results/shape_audit.csv,33,case | profile | sign | direct_tp | direct_tm | direct_pos | direct_neg | direct_ceiling | direct_lag | fine_tp | fine_tm | fine_pos | fine_neg | fine_ceiling | fine_lag | rank32_tp | rank32_tm | rank32_pos | rank32_neg | rank32_ceiling | rank32_lag | rank64_tp | rank64_tm | rank64_pos | rank64_neg | rank64_ceiling | rank64_lag | noax_tp | noax_tm | noax_pos | noax_neg | noax_ceiling | noax_lag
+data/flow-and-wall-transfer/results/shape_scores.csv,22,case | profile | sign | lag | pred_lag | lagerr | P | pred_P | P_relerr | weak | bilateral | regime | pred_regime | regret | lag_mesh | P_mesh | regime_mesh_changed | NRMSE | tp | fp | fn | tn
+data/axial-wall-conduction/extension/results/scores.csv,18,A | Re0 | R | c | K | profile | P | lag | P_coarse | P_fine | rank32 | error32 | lagerror32 | order32 | rank64 | error64 | lagerror64 | order64
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!cases.csv,17,nx | R | c | k | split | sub | t_min | t_max | gap | peak | curv_min | curv_max | single_peak | opening_margin | endpoint | threshold_exceeded | interior_extrema
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!direct.csv,10,nx | R | c | k | split | sub | lag | peak | maxerr | at_alignment
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!gpu_predictions.csv,16,method | R | c | k | split | peak | pred_peak | attained | gap | pred_gap | abs_gap_error | relative_peak_error_pct | regret_pct | peak_class_correct | uniform_error | amplitude_error_bound
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!widths.csv,15,nx | R | c | k | split | sub | margin | left | right | width | duration | ratio | prediction | bounded | error_percent
+data/axial-wall-conduction/results/offclock_12.csv,9,input | port | lag | start | width | knots | interval | LP | error
+data/axial-wall-conduction/results/scores.csv,20,A | Re | R | c | K | profile | P_ref | lag_ref | P_coarse | P_fine | off | off_error | off_lag_error | off_order | off_decision | on | on_error | on_lag_error | on_order | on_decision
+data/axial-wall-conduction/results/terminal_1260.csv,16,R | c | K | split | epsilon | P | e | S1 | Sconstant | eta | separation | bound | slack | zero_margin | constant_margin | bounded
+data/duct-geometry-and-sensors/near/results/scores.csv,13,id | R | target | achieved | angle | P32 | P64 | guard | decision | medium | fine | raw_correct | covered
+data/duct-geometry-and-sensors/parity/results/returns/scores.csv,9,L | R | lag | left_peak | bulk_same_time | bulk_peak | right_peak | time | reconstruction_error
+data/duct-geometry-and-sensors/parity/results/scores.csv,12,L | depth | Pr | R | load | sensor | P | model | ape | lag | lag_error | linfty
+data/duct-geometry-and-sensors/results/decisions.csv,13,L | depth | Pr | R | limit | guard | P_model | P_ref | P_coarse | decision | truth | correct | coarse_agrees
+data/duct-geometry-and-sensors/results/gaps.csv,6,L | depth | Pr | gap | gap32 | gap64
+data/duct-geometry-and-sensors/results/history_windows.csv,8,L | depth | Pr | R | shape | grid | extended | max_after_primary
+data/duct-geometry-and-sensors/results/mesh_audit/results.csv,2,id | P
+data/duct-geometry-and-sensors/results/return_and_bound.csv,16,L | depth | Pr | R | guard | covered | coarse_covered | waveform_bound | amplitude_error | knot_lag | regret | direct_lag | return_P | direct_fraction | reconstruction_error | ref_signed_error
+data/duct-geometry-and-sensors/results/scores.csv,19,L | depth | Pr | R | shape | P | lag | tp | coarse | fine | fine_tp | extended | horizon_change | P32 | lag32 | tp32 | P64 | lag64 | tp64
+data/stationary-reference/control/comparison.csv,7,method | J | cross | action2 | diff | lo | hi
+data/stationary-reference/control/fresh_comparison.csv,7,method | J | cross | action2 | diff | lo | hi
+data/stationary-reference/correction/examples.csv,4,gap | method | a | peak
+data/stationary-reference/correction/fine_intervention.csv,12,R | c | gap | method | baseline | open_cross | n | cross | peak | mean_a | abs_a | nmodels
+data/stationary-reference/correction/fresh_geometry.csv,11,R | c | gap | port | off | best | post0 | postbest | local_lb | pre | a
+data/stationary-reference/correction/geometry.csv,14,R | c | grid | port | width | cap | gap | off | best | post0 | postbest | local_lb | pre | a
+data/stationary-reference/correction/timing.csv,14,group | R | c | gap | method | isolated_lead | actual_lead | scale | off | best | a | uncorrected_peak_time | H_at_peak | local_lb
+data/stationary-reference/gpu/lattice-flow-and-temperature/thresholds.csv,16,q | h | period_x | R | operation | thermal_grid | code | threshold | y | calibration | M1 | M2 | M3_witness | min_events | power_mismatch | thermal_updates
+data/stationary-reference/gpu/lattice-flow-and-temperature/wall_parity.csv,9,R | scheme | eta | peak_ratio | D2_over_fixed | E_at_065 | O_at_065 | mirror_relative | mix_relative
+data/stationary-reference/gpu/lattice-flow-and-temperature/one_wall_centered.csv,8,R | threshold | cpu_spec | D2_over_cpu_spec | peak | D2_over_spec | D3_witness | D_order
+data/stationary-reference/gpu/lattice-flow-and-temperature/weak_rotation_orders.csv,6,scheme | R_lo | R_hi | t_over_t0 | even_order | odd_order
+data/stationary-reference/gpu/switching-delay-responses.zip!bands.csv,5,case | kernel | sd | count | intervals
+data/stationary-reference/gpu/switching-delay-responses.zip!ports.csv,5,case | first | delay | predicted | observed
+data/stationary-reference/gpu/switching-delay-responses.zip!summary.csv,4,case | peak | peak_time | max_trace_error
+data/stationary-reference/gpu/long-interval-responses.zip!summary.csv,9,grid | limit | peak_g | peak_direct_local | time_peak | margin | max_wave_error | tail | intervals
+data/stationary-reference/mesh-comparison/benchmark.csv,8,method | seed | rep | wall_s | cpu_s | parameter | training_episodes | decisions_per_episode
+data/stationary-reference/mesh-comparison/cases.csv,11,grid | R | c | port | case | steps | dt | balance | peak | peak_time | trace_error
+data/stationary-reference/mesh-comparison/frozen_heat.csv,11,device | grid | R | task | method | seed | hazard | n | metric | value | count
+data/stationary-reference/mesh-comparison/frozen_risk.csv,11,device | grid | R | task | method | seed | hazard | n | metric | value | count
+data/stationary-reference/mesh-comparison/heat_summary.csv,11,grid | group | method | J | cross | action2 | theta2 | excess2 | diff | lo | hi
+data/stationary-reference/mesh-comparison/long_band.csv,10,case | peak | critical_peak | curvature | predicted | actual | margin | predicted_halfwidth | left | right
+data/stationary-reference/mesh-comparison/long_closure.csv,3,case | kernel | remote_closure
+data/figures/long_envelope.csv,3,grid | gap | M
+data/stationary-reference/mesh-comparison/ports.csv,7,grid | R | time_up | time_down | lead | gain_ratio | step_gap
+data/stationary-reference/mesh-comparison/risk_budget.csv,6,trajectories | method | R | hazard | seed | cost
+data/stationary-reference/mesh-comparison/risk_summary.csv,11,grid | group | method | J | cross | action2 | theta2 | excess2 | diff | lo | hi
+data/stationary-reference/mesh-comparison/short_transitions.csv,5,grid | kernel | split | closure | first_closure
+data/figures/timing.csv,15,grid | R | gap | off | peak_time | up | down | up_scaled | up_early | up_both | up_at_peak | down_fixed | min_lead | peak_only_lead | first_action
+data/stationary-reference/long-interval/actuator_policies.csv,12,law | param | grid | R | rate | updated | method | seed | n | J | action2 | exceed2
+data/stationary-reference/long-interval/cross_sections.csv,4,grid | time | x | Y
+data/stationary-reference/long-interval/duration.csv,8,grid | on | off | measured_duration | gap_width | width_ratio | predicted_ratio | relative_error
+data/stationary-reference/long-interval/field_mesh.csv,5,time | region | rmse | relative_rms | outlet_rms
+data/stationary-reference/long-interval/frames.csv,8,grid | time | outlet | float32_error | hot_flux | hot_part | cold_part | below_limit_flux
+data/stationary-reference/long-interval/grids.csv,16,grid | p | kappa | peak_time | direct | peak | margin | pair | half | left | right | width | maxerr | tail | balance | steps
+data/stationary-reference/long-interval/moments.csv,17,grid | law2 | law5 | share | q | latency2 | latency5 | sd2 | sd5 | pred_center | pred_half | left | right | actual_center | actual_half | predicted_exists | actual_exists
+data/stationary-reference/long-interval/queue.csv,7,R | rate | lag | method | seed | J | trace_queue_error
+data/stationary-reference/long-interval/traces.csv,4,grid | time | Y | pred
+data/stationary-reference/momentum-verification/bands.csv,11,p | t_peak | center | margin | left | right | width | grid | method | independent_center | direct_diff
+data/stationary-reference/momentum-verification/heat_time_exact.csv,3,sub | dt | max_abs
+data/stationary-reference/momentum-verification/mach.csv,7,h | uref | mach | bulk | axial | secondary | p
+data/stationary-reference/momentum-verification/momentum.csv,13,h | R | MAC_bulk | MAC_secondary | exact_axial | LBM_bulk | LBM_secondary | rel_axial | rel_secondary | iterations | residual | div | update
+data/stationary-reference/momentum-verification/momentum_refinement.csv,9,grid | h | p | t_peak | center | margin | left | right | width
+data/stationary-reference/momentum-verification/policy.csv,6,source | method | R | rate | seed | J
+data/stationary-reference/momentum-verification/policy_intervals.csv,5,source | versus | mean | lo | hi
+data/stationary-reference/momentum-verification/ports.csv,5,source | R | port | peak | max_error
+data/stationary-reference/momentum-verification/thermal_timestep.csv,6,grid | method | sub | dt | p | p_gpu
+data/stationary-reference/momentum-verification/wave_errors.csv,5,grid | cpu_gpu_lbm | peak_cpu_gpu_lbm | cross_method | peak_cross_method
+data/stationary-reference/correction/examples.csv,4,gap | method | a | peak
+data/stationary-transients/pulse-control/results/fine_fixed.csv,7,R | c | gap | amplitude | open_cross | cross | peak
+data/stationary-reference/correction/fine_intervention.csv,12,R | c | gap | method | baseline | open_cross | n | cross | peak | mean_a | abs_a | nmodels
+data/stationary-transients/pulse-control/results/fresh_fixed.csv,7,R | c | gap | amplitude | open_cross | cross | peak
+data/stationary-reference/correction/fresh_geometry.csv,11,R | c | gap | port | off | best | post0 | postbest | local_lb | pre | a
+data/stationary-transients/pulse-control/results/fresh_intervention.csv,12,R | c | gap | method | baseline | open_cross | n | cross | peak | mean_a | abs_a | nmodels
+data/stationary-reference/correction/geometry.csv,14,R | c | grid | port | width | cap | gap | off | best | post0 | postbest | local_lb | pre | a
+data/stationary-transients/pulse-control/results/initial_fixed.csv,7,R | c | gap | amplitude | open_cross | cross | peak
+data/stationary-transients/pulse-control/results/initial_intervention.csv,12,R | c | gap | method | baseline | open_cross | n | cross | peak | mean_a | abs_a | nmodels
+data/stationary-transients/pulse-control/results/interventions.csv,12,R | c | grid | gap | method | baseline | open_cross | n | cross | peak | abs_a | mean_a
+data/stationary-transients/pulse-control/results/pair_bounds.csv,13,group | R | c | gap | port | minimum | single | single_age | pair_excess | pair | age_a | age_b | error
+data/stationary-transients/pulse-control/results/single_bounds.csv,9,group | R | c | gap | port | minimum | single | single_age | pair_excess
+data/stationary-reference/correction/timing.csv,14,group | R | c | gap | method | isolated_lead | actual_lead | scale | off | best | a | uncorrected_peak_time | H_at_peak | local_lb
+data/stationary-reference/mesh-comparison/benchmark.csv,8,method | seed | rep | wall_s | cpu_s | parameter | training_episodes | decisions_per_episode
+data/stationary-reference/mesh-comparison/cases.csv,11,grid | R | c | port | case | steps | dt | balance | peak | peak_time | trace_error
+data/stationary-reference/mesh-comparison/frozen_heat.csv,11,device | grid | R | task | method | seed | hazard | n | metric | value | count
+data/stationary-reference/mesh-comparison/frozen_risk.csv,11,device | grid | R | task | method | seed | hazard | n | metric | value | count
+data/stationary-reference/mesh-comparison/heat_summary.csv,11,grid | group | method | J | cross | action2 | theta2 | excess2 | diff | lo | hi
+data/stationary-reference/mesh-comparison/long_band.csv,10,case | peak | critical_peak | curvature | predicted | actual | margin | predicted_halfwidth | left | right
+data/stationary-reference/mesh-comparison/long_closure.csv,3,case | kernel | remote_closure
+data/figures/long_envelope.csv,3,grid | gap | M
+data/stationary-reference/mesh-comparison/ports.csv,7,grid | R | time_up | time_down | lead | gain_ratio | step_gap
+data/stationary-reference/mesh-comparison/risk_budget.csv,6,trajectories | method | R | hazard | seed | cost
+data/stationary-reference/mesh-comparison/risk_summary.csv,11,grid | group | method | J | cross | action2 | theta2 | excess2 | diff | lo | hi
+data/stationary-reference/mesh-comparison/short_transitions.csv,5,grid | kernel | split | closure | first_closure
+data/figures/timing.csv,15,grid | R | gap | off | peak_time | up | down | up_scaled | up_early | up_both | up_at_peak | down_fixed | min_lead | peak_only_lead | first_action
+data/stationary-reference/gpu/long-interval-responses.zip!summary.csv,9,grid | limit | peak_g | peak_direct_local | time_peak | margin | max_wave_error | tail | intervals
+data/stationary-reference/long-interval/actuator_policies.csv,12,law | param | grid | R | rate | updated | method | seed | n | J | action2 | exceed2
+data/stationary-reference/long-interval/cross_sections.csv,4,grid | time | x | Y
+data/stationary-reference/long-interval/duration.csv,8,grid | on | off | measured_duration | gap_width | width_ratio | predicted_ratio | relative_error
+data/stationary-reference/long-interval/field_mesh.csv,5,time | region | rmse | relative_rms | outlet_rms
+data/stationary-reference/long-interval/frames.csv,8,grid | time | outlet | float32_error | hot_flux | hot_part | cold_part | below_limit_flux
+data/stationary-reference/long-interval/grids.csv,16,grid | p | kappa | peak_time | direct | peak | margin | pair | half | left | right | width | maxerr | tail | balance | steps
+data/stationary-reference/long-interval/moments.csv,17,grid | law2 | law5 | share | q | latency2 | latency5 | sd2 | sd5 | pred_center | pred_half | left | right | actual_center | actual_half | predicted_exists | actual_exists
+data/stationary-reference/long-interval/queue.csv,7,R | rate | lag | method | seed | J | trace_queue_error
+data/stationary-reference/long-interval/traces.csv,4,grid | time | Y | pred
+data/stationary-reference/momentum-verification/bands.csv,11,p | t_peak | center | margin | left | right | width | grid | method | independent_center | direct_diff
+data/stationary-reference/momentum-verification/heat_time_exact.csv,3,sub | dt | max_abs
+data/stationary-reference/momentum-verification/mach.csv,7,h | uref | mach | bulk | axial | secondary | p
+data/stationary-reference/momentum-verification/momentum.csv,13,h | R | MAC_bulk | MAC_secondary | exact_axial | LBM_bulk | LBM_secondary | rel_axial | rel_secondary | iterations | residual | div | update
+data/stationary-reference/momentum-verification/momentum_refinement.csv,9,grid | h | p | t_peak | center | margin | left | right | width
+data/stationary-reference/momentum-verification/policy.csv,6,source | method | R | rate | seed | J
+data/stationary-reference/momentum-verification/policy_intervals.csv,5,source | versus | mean | lo | hi
+data/stationary-reference/momentum-verification/ports.csv,5,source | R | port | peak | max_error
+data/stationary-reference/momentum-verification/thermal_timestep.csv,6,grid | method | sub | dt | p | p_gpu
+data/stationary-reference/momentum-verification/wave_errors.csv,5,grid | cpu_gpu_lbm | peak_cpu_gpu_lbm | cross_method | peak_cross_method
+data/stationary-transients/results/delay/band_changes.csv,5,wave | kernel | before | after | sd
+data/stationary-transients/results/delay/bands_vs_smoothing.csv,5,wave | kernel | sd | n | edges
+data/stationary-transients/results/delay/factor_pairs.csv,9,wave | kernel | sd | alpha | base_delays | C_return | D_return | power_difference | different_crossing
+data/stationary-transients/results/delay/partition_comparison.csv,9,R | upstream_fraction | instantaneous_programmed_delay | plug_spacing | plug_return | tmin | tmax | spacing | return_ceiling
+data/stationary-transients/results/delay/port_delays.csv,16,record | R | capacity | first | kernel | sd | delay | t_first | t_second | from_peaks | from_full | M | M_pred | cut | bands | intervals
+data/stationary-transients/results/delay/return_envelope.csv,5,wave | kernel | sd | lag | M
+data/stationary-transients/results/delay/schedule_survey.csv,15,wave | kernel | sd | delay | schedule | cut | predicted | isolated_clipped | error_bound | certified | cases | crosses | naive_wrong | lowest | highest
+data/stationary-transients/results/delay/shear_storage.csv,7,capacity | velocity | mean_velocity | spacing | peak_to_peak | tmax | tmin
+data/stationary-transients/results/delay/smoothing_grid.csv,8,R | grid | clock | kernel | split | first_closure | closure | single_width
+data/stationary-transients/results/delay/variance_law.csv,14,grid | R | eps | kernel | q | p | curvature | sd | w0 | cut | lower | upper | width_ratio | predicted
+data/stationary-transients/results/focused/cross_contrasts.csv,8,specification | metric | axial_at_coarse | transverse_at_coarse | interaction | diagonal | axial_midpoint | transverse_midpoint
+data/stationary-transients/results/focused/cross_grid.csv,15,grid | nx | nz | ny | specification | y | p0 | M2 | ratio | eps | P2 | lower | upper | coefficient | local_prediction
+data/stationary-transients/results/focused/gap_bands.csv,4,R | direction | inf_gap | sup_gap
+data/stationary-transients/results/focused/gap_bounds.csv,7,grid | R | eps | q | P_cond | lower | upper
+data/stationary-transients/results/focused/gap_fixed.csv,18,R | grid | dt | M_same | M_opposite | P0_marginal | pulse_peak | return_isolated | cut | exceeds | gap_critical | gap_same_local_estimate | P_gap_one_same | P_gap_one_opposite | gap_same | gap_opposite | exceeds_gap_point1 | exceeds_gap_one
+data/stationary-transients/results/focused/gap_mesh_forecast.csv,6,R | p96_sampled | p112_sampled | predicted_p128 | return_p_threshold | predicted_return_possible
+data/stationary-transients/results/focused/gap_permutations.csv,6,taps | bins | unrestricted | min_gap_half | conditional_half | critical_gap
+data/stationary-transients/results/focused/gap_pulses.csv,4,R | grid | time | g
+data/stationary-transients/results/focused/gap_shape.csv,13,grid | R | eps | q | dt | cut | gap | gap_scale | P0 | P_cond | order14 | retained | prediction
+data/stationary-transients/results/focused/gap_transition.csv,9,R | grid | relative_shift | return_ceiling | extrema_gap | threshold | gap_same | gap_return | gap_critical
+data/stationary-transients/results/focused/gap_transport.csv,10,compare | R_minus | R_plus | t_minus | t_plus | g_minus | g_plus | field | weights | total
+data/stationary-transients/results/focused/ordered_ceilings.csv,2,taps | M3
+data/stationary-transients/results/focused/permutations.csv,4,permutations | distinct_spectra | with_C_spectrum | common_p2
+data/stationary-transients/results/focused/raw_phase_comparison.csv,4,code | raw_probability | sampling_se | RQMC_probability
+data/stationary-transients/results/focused/raw_phase_trials.csv,4,replicate | code | count | trials
+data/stationary-transients/results/focused/shape.csv,12,series | grid | R | code | branch | eps | M2 | power | coefficient | prediction | prob | lower_order
+data/stationary-transients/results/focused/three_jump.csv,4,code | p3 | scramble_se | half95
+data/stationary-transients/results/focused/three_jump_replicates.csv,5,seed | code | p3 | base_triples | threshold
+data/stationary-transients/results/focused/twins.csv,9,code | taps | autocorrelation | M2 | branch | p2 | M3 | witness_ages | witness_signs
+data/material-and-heater-transfer/cases.csv,17,nx | R | c | k | split | sub | t_min | t_max | gap | peak | curv_min | curv_max | single_peak | opening_margin | endpoint | threshold_exceeded | interior_extrema
+data/material-and-heater-transfer/clock.csv,16,R | c | k | split | dt | gap | peak | margin | left | right | width | duration | ratio | prediction | bounded | error_percent
+data/material-and-heater-transfer/direct.csv,10,nx | R | c | k | split | sub | lag | peak | maxerr | at_alignment
+data/material-and-heater-transfer/material_direct.csv,8,R | c | k | split | predicted_lag | direct_peak | optimum | maxerr
+data/material-and-heater-transfer/predictions.csv,16,method | R | c | k | split | peak | pred_peak | attained | gap | pred_gap | abs_gap_error | relative_peak_error_pct | regret_pct | peak_class_correct | uniform_error | amplitude_error_bound
+data/material-and-heater-transfer/widths.csv,15,nx | R | c | k | split | sub | margin | left | right | width | duration | ratio | prediction | bounded | error_percent
+data/method-verification/coarse_intervals.csv,7,cohort | method | thermofa | tuned | difference | lower | upper
+data/method-verification/coarse_transfer.csv,8,cohort | R | c | rate | seed | method | sigma | J
+data/method-verification/fit_replay.csv,7,method | sigma | lr | seed | epoch | gain_error | loss_error
+data/method-verification/full_span.csv,9,R | order | dt | divergence | outlet_error | field_error | relative_field_error | change_to_next | observed_order
+data/method-verification/training_contexts.csv,5,seed | update | p012 | p038 | distinct_flows
+data/stationary-sensitivity/curvature.csv,4,filename | peak | peak_time | curvature
+data/stationary-sensitivity/delay_components.csv,10,histories | R | rate | gain_seed | mode | J | active | tail | effort | queue_error
+data/stationary-sensitivity/exploration.csv,13,method | sigma | lr | chosen | seed | theta1 | theta2 | epoch | validation | R | rate | flux | J
+data/stationary-sensitivity/linear_source.csv,3,grid | scheme | max_error
+data/stationary-sensitivity/rise_boundaries.csv,5,configuration | kernel | split | left_closes | right_closes
+data/stationary-sensitivity/selected_paired.csv,5,flux | against | difference | low | high
+data/stationary-sensitivity/template_diagnosis.csv,5,set | n | predicted_within_work_target | fraction | mean_underprediction
+data/stationary-transport/plug_check.csv,3,nx | scheme | max_abs
+data/stationary-transport/tables/bands.csv,19,grid | solid | axial_order | centered | sub | axial_sign | secondary_sign | p | tail | peak | time | margin | left | right | width | duration | ratio | direct | maxerr
+data/stationary-transport/tables/port_feasibility.csv,8,R | lag | peak | up | down | up_scaled | early | minimum_advance
+data/stationary-transport/tables/port_policy.csv,5,R | hazard | method | seed | loss
+data/stationary-transport/tables/refinement.csv,9,grid | solid | axial_order | centered | sub | axial_sign | secondary_sign | p | tp
+data/duct-width/study/reference_velocity_exchange.csv,9,grid | solid | axial_order | centered | sub | axial_sign | secondary_sign | p | tp
+data/stationary-transport/tables/weight_sweep.csv,13,a | b | r | relative_margin | pred | peak | time | margin | left | right | width | duration | ratio
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!cases.csv,17,nx | R | c | k | split | sub | t_min | t_max | gap | peak | curv_min | curv_max | single_peak | opening_margin | endpoint | threshold_exceeded | interior_extrema
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!direct.csv,10,nx | R | c | k | split | sub | lag | peak | maxerr | at_alignment
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!gpu_predictions.csv,16,method | R | c | k | split | peak | pred_peak | attained | gap | pred_gap | abs_gap_error | relative_peak_error_pct | regret_pct | peak_class_correct | uniform_error | amplitude_error_bound
+data/axial-wall-conduction/inputs/stationary-outlet-responses.zip!widths.csv,15,nx | R | c | k | split | sub | margin | left | right | width | duration | ratio | prediction | bounded | error_percent
+data/stationary-matrix/analysis/curvature.csv,11,R | c | K | f | eps | eta | relative_level | bounded | ratio | prediction | abs_error
+data/stationary-matrix/analysis/regimes.csv,9,R | c | K | f | peak | single_peak | weak_fraction | regime | coarse_regime
+data/stationary-matrix/analysis/transfer_bias.csv,10,R | c | K | f | target | prediction | endpoint_peak_chord | negative_bias | mixing_deficit | material_remainder
+data/stationary-matrix/cpu/checks.csv,13,R | c | k | split | mode | horizon | lag | maxerr | peak | gpu_optimal_peak | endpoint | min_time | max_time
+data/grid-convergence/inputs/code_risk.csv,8,code | tau | exponent | prob | se | leading | scaled | omitted
+data/grid-convergence/inputs/code_single_integral.csv,5,conditional | numerical_bound | leading | importance | importance_se
+data/grid-convergence/inputs/code_strata.csv,5,code | n | conditional | se | weight
+data/axial-wall-conduction/results/scores.csv,20,A | Re | R | c | K | profile | P_ref | lag_ref | P_coarse | P_fine | off | off_error | off_lag_error | off_order | off_decision | on | on_error | on_lag_error | on_order | on_decision
+data/grid-convergence/inputs/onset.csv,7,code | tau | prob | se | effective_order | first_event_fraction | omitted
+data/stationary-transients/results/focused/three_jump.csv,4,code | p3 | scramble_se | half95
+data/stationary-transients/results/focused/three_jump_replicates.csv,5,seed | code | p3 | base_triples | threshold
+data/grid-convergence/results/grid_seeds.csv,9,seed | design | train | valid | theta1 | theta2 | selected_unit | DC | RC
+data/grid-convergence/results/poisson_replicates.csv,4,code | n | rep | prob
+data/grid-convergence/results/poisson_terms.csv,7,code | n | Pn | se | weight | contribution | weighted_se
+data/grid-convergence/results/weight_stats.csv,7,grid | mode | k | mean_max | median_max | frac95 | mean_ess
+data/grid-convergence/results/poisson_terms.csv,7,code | n | Pn | se | weight | contribution | weighted_se
+data/stationary-transients/results/focused/three_jump.csv,4,code | p3 | scramble_se | half95
+data/stationary-transients/results/focused/twins.csv,9,code | taps | autocorrelation | M2 | branch | p2 | M3 | witness_ages | witness_signs
+data/switching-protocol/results/horizon_cells.csv,7,scheme | rotation | hazard | seed | forecast_outputs | J | queue_error
+data/switching-protocol/results/phase_replicates.csv,6,design | level | sign1 | sign2 | rep | conditional
+data/stationary-contact/results/applied_returns.csv,11,A | Re | R | rc | locked_lag | applied_lag | actual_amplitude | step_ceiling | attained | superposition_linf | peak_at
+data/stationary-contact/results/challenge/rotation_gaps.csv,9,A | capacity | rc | coupled | lowpass | perfect | medium | coarse | fine
+data/stationary-contact/results/challenge/scores.csv,23,A | Re | R | rc | capacity | tp_coupled | tp_lowpass | tp_perfect | tp_coarse | tp_medium | lag_coupled | lag_lowpass | lag_perfect | lag_coarse | lag_medium | P_coupled | P_lowpass | P_perfect | P_coarse | P_medium | tp_fine | lag_fine | P_fine
+data/stationary-contact/results/paired_contact.csv,23,A | Re | R | rc | tp_coarse | tp_medium | tp_fine | tp_r24 | tp_r48 | tp_mesh_stable | lag_coarse | lag_medium | lag_fine | lag_r24 | lag_r48 | lag_mesh_stable | P_coarse | P_medium | P_fine | P_r24 | P_r48 | P_mesh_stable | P_fraction_loss
+data/stationary-contact/results/rotation_gaps.csv,10,A | Re | rc | coarse | medium | fine | r24 | r48 | perfect | mesh_stable
+data/stationary-contact/results/scores.csv,25,A | Re | R | rc | tp_coarse | tp_medium | tp_fine | tp_r24 | tp_r48 | lag_coarse | lag_medium | lag_fine | lag_r24 | lag_r48 | P_coarse | P_medium | P_fine | P_r24 | P_r48 | perfect_tp | lumped_tp | common_lag | common_ceiling | full_max_trace_error_over_range | split_max_trace_error_over_range
+data/stationary-contact/results/slab.csv,8,h | rc | omega | re | im | exact_re | exact_im | relative_error
+data/stationary-contact/results/temporal/diagnostics.csv,8,stage | case | capacity | metric | rate | original | age | pred
+data/stationary-reference/mesh-comparison/risk_summary.csv,11,grid | group | method | J | cross | action2 | theta2 | excess2 | diff | lo | hi
+data/pulse-control/results/explicit_steps.csv,12,nx | nz | ny | wall_normal | interface | spanwise | axial | max_wall | max_fluid | sub | dt | dt_rate
+data/pulse-control/results/plug_windows.csv,6,nx | power | early | front | late | fixed_075
+data/pulse-control/results/projection.csv,12,R | nx | nz | ny | scheme | peak | peak_area | max_wave_diff | max_diff_over_peak | div | cor_velocity | cor_area
+data/pulse-control/results/pulsatile.csv,9,epsilon | phase_quarters | lag | exact_peak | shifted_peak | frozen_linf | fv128 | fv256 | fv512
+data/pulse-control/results/saturation.csv,9,scheme | R | rate | history | decision | posterior_future_overflow | linear_clipped | per_model_bounded | abs_delta
+data/pulse-control/results/test_cells.csv,6,scheme | rotation | policy_index | hazard | test_seed | mean_loss
+data/sinusoidal-flow/production/results/scores/first_arrival/step_first_min.csv,7,aspect | period | rotation | phase | pred | direct | error
+data/sinusoidal-flow/production/results/scores/first_arrival/step_rotation_pairs.csv,6,aspect | period | phase | pred | direct | match
+data/sinusoidal-flow/production/results/scores/medium/choices.csv,7,flow | phase | model | pred | direct | match | regret
+data/sinusoidal-flow/production/results/scores/medium/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/sinusoidal-flow/production/results/scores/medium/flows.csv,6,flow | model | correct | regretmax | peakmean | wavemean
+data/sinusoidal-flow/production/results/scores/medium/identity.csv,4,flow | phase | lag | identity_sup
+data/sinusoidal-flow/production/results/scores/medium/mesh.csv,8,flow | phase | coarse | fine | changed | max_peak_rel | mean_peak_rel | runner_up_gap
+data/sinusoidal-flow/production/results/scores/medium_all/choices.csv,7,flow | phase | model | pred | direct | match | regret
+data/sinusoidal-flow/production/results/scores/medium_all/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/sinusoidal-flow/production/results/scores/medium_all/flows.csv,6,flow | model | correct | regretmax | peakmean | wavemean
+data/sinusoidal-flow/production/results/scores/medium/identity.csv,4,flow | phase | lag | identity_sup
+data/sinusoidal-flow/production/results/scores/medium_all/mesh.csv,8,flow | phase | coarse | fine | changed | max_peak_rel | mean_peak_rel | runner_up_gap
+data/sinusoidal-flow/production/results/scores/sensitivity/ages.csv,7,flow | phase | lag | t_direct | t_model | error | boundary
+data/sinusoidal-flow/production/results/scores/sensitivity/uncertain_phase.csv,6,flow | phase | shift | choice | correct | regret
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/choices.csv,7,flow | phase | model | pred | direct | match | regret
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/flows.csv,6,flow | model | correct | regretmax | peakmean | wavemean
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/identity.csv,4,flow | phase | lag | identity_sup
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/mesh.csv,8,flow | phase | coarse | fine | changed | max_peak_rel | mean_peak_rel | runner_up_gap
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/step_first_min.csv,7,aspect | period | rotation | phase | pred | direct | error
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_all/step_rotation_pairs.csv,6,aspect | period | phase | pred | direct | match
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_primary/choices.csv,7,flow | phase | model | pred | direct | match | regret
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_primary/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_primary/flows.csv,6,flow | model | correct | regretmax | peakmean | wavemean
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_primary/identity.csv,4,flow | phase | lag | identity_sup
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu32_primary/mesh.csv,8,flow | phase | coarse | fine | changed | max_peak_rel | mean_peak_rel | runner_up_gap
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/choices.csv,7,flow | phase | model | pred | direct | match | regret
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/flows.csv,6,flow | model | correct | regretmax | peakmean | wavemean
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/identity.csv,4,flow | phase | lag | identity_sup
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/mesh.csv,8,flow | phase | coarse | fine | changed | max_peak_rel | mean_peak_rel | runner_up_gap
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/step_first_min.csv,7,aspect | period | rotation | phase | pred | direct | error
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_all/step_rotation_pairs.csv,6,aspect | period | phase | pred | direct | match
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_primary/choices.csv,7,flow | phase | model | pred | direct | match | regret
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_primary/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_primary/flows.csv,6,flow | model | correct | regretmax | peakmean | wavemean
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_primary/identity.csv,4,flow | phase | lag | identity_sup
+data/sinusoidal-flow/analysis/direct-responses.zip!report/gpu48_primary/mesh.csv,8,flow | phase | coarse | fine | changed | max_peak_rel | mean_peak_rel | runner_up_gap
+data/sinusoidal-flow/analysis/derived/choices.csv,9,grid | flow | phase | model | chosen | optimal | attained | best | regret
+data/sinusoidal-flow/analysis/derived/direct_return_identity.csv,4,grid | flow | phase | difference
+data/sinusoidal-flow/analysis/derived/errors.csv,7,grid | flow | phase | lag | model | signed | wave
+data/sinusoidal-flow/analysis/derived/lobes.csv,10,grid | flow | phase | lag | positive | negative_abs | margin_relative | error_sup | stable | switched
+data/sinusoidal-flow/analysis/derived/mesh.csv,8,grid | flow | phase | previous | fine | mean_delta | max_delta | gap
+data/sinusoidal-flow/analysis/derived/native_comparison.csv,5,grid | flow | phase | lag | difference
+data/sinusoidal-flow/analysis/derived/phase_offset.csv,6,grid | flow | phase | delta | correct | regret
+data/sinusoidal-flow/analysis/derived/phase_separation.csv,6,distance_cycles | n | phase_mean_peak_error | shift_mean_peak_error | mean_mean_peak_error | discharge_mean_peak_error
+data/sinusoidal-flow/analysis/derived/pulse_age.csv,9,grid | flow | phase | lag | direct | pred | temperature_direct | temperature_pred | sign_reversal
+data/sinusoidal-flow/analysis/derived/steps.csv,9,grid | flow | A | T | R | phase | direct | pred | quadratic
+data/sinusoidal-flow/analysis/derived/ties.csv,8,grid | A | T | phase | minus | plus | quadratic_difference | pred
+data/sinusoidal-flow/validation/results/scores/first_arrival/step_rotation_pairs.csv,6,aspect | period | phase | pred | direct | match
+data/sinusoidal-flow/validation/results/scores/gpu48/errors.csv,8,flow | phase | lag | model | peak | peak_pred | peak_rel | wave_rel
+data/pressure-harmonics/analysis/direct-responses.zip!scores/error.csv,8,grid | case | waveform | phase | model | lag | signed | sup
+data/pressure-harmonics/analysis/direct-responses.zip!scores/first_minimum.csv,6,grid | case | waveform | phase | direct | pred
+data/pressure-harmonics/analysis/direct-responses.zip!scores/mesh.csv,5,case | phase | winner_changed | mean_relative | max_relative
+data/pressure-harmonics/analysis/direct-responses.zip!scores/onset.csv,7,grid | case | waveform | phase | delta | correct | regret
+data/pressure-harmonics/analysis/direct-responses.zip!scores/peak_age.csv,11,grid | case | waveform | phase | lag | direct_sample | pred_sample | error_t0 | sign_flip | margin | certified
+data/pressure-harmonics/analysis/direct-responses.zip!scores/rank.csv,9,grid | case | waveform | phase | model | correct | lag | best | regret
+data/pressure-harmonics/analysis/direct-responses.zip!scores/rotation_pairs.csv,6,grid | positive_case | negative_case | phase | direct_delta_samples | pred_delta_samples
+data/pressure-harmonics/analysis/direct-responses.zip!scores/summary.csv,16,grid | model | waveform | case | selection | starts | hits | regret_mean | regret_max | within_one_percent | pulses | peak_mean | peak_p95 | peak_max | bias | wave_sup_mean
+data/pressure-harmonics/analysis/direct-responses.zip!scores/validation.csv,5,kind | grid | case | error | tolerance
+data/pressure-harmonics/analysis/derived/error.csv,8,grid | case | waveform | phase | model | lag | signed | sup
+data/pressure-harmonics/analysis/derived/first_minimum.csv,6,grid | case | waveform | phase | direct | pred
+data/pressure-harmonics/analysis/derived/harmonic_pairs.csv,8,phase | paired_case | best_sine | best_harmonic | pred_sine | pred_harmonic | changed | detected
+data/pressure-harmonics/analysis/derived/harmonic_summary.csv,10,model | pairs | changed | unchanged | detected | false_alarms | both_lags_correct_when_changed | both_lags_correct | harmonic_hits | sine_hits
+data/pressure-harmonics/analysis/derived/harmonic_transfer.csv,7,case | phase | ref_sine | ref_two | model_two | reuse_loss | phase_model_loss
+data/pressure-harmonics/analysis/derived/matched_scores.csv,19,panel | model | n | hits | within1 | mean_loss | worst | mean_err | median_err | p95_err | max_err | signed | low | high | over | sup | quarter_hits | quarter_n | quarter_worst
+data/pressure-harmonics/analysis/derived/mesh.csv,16,low | high | case | phase | winner_changed | mean_relative | max_relative | low_lag | high_lag | loss_on_high | fine_gap | chosen_lag | low_top | low_alt | high_top | high_alt
+data/pressure-harmonics/analysis/derived/onset.csv,7,grid | case | waveform | phase | delta | correct | regret
+data/pressure-harmonics/analysis/derived/peak_age.csv,13,grid | case | waveform | phase | lag | direct_sample | pred_sample | error_t0 | sign_flip | margin | certified | direct_value | pred_value
+data/pressure-harmonics/analysis/derived/rank.csv,13,grid | case | waveform | phase | model | correct | lag | best | regret | attained | optimum | pred_choice_rank | gap
+data/pressure-harmonics/analysis/derived/rotation_pairs.csv,6,grid | positive_case | negative_case | phase | direct_delta_samples | pred_delta_samples
+data/pressure-harmonics/analysis/derived/summary.csv,16,case | waveform | selection | grid | model | starts | hits | regret_mean | regret_max | within_one_percent | pulses | peak_mean | peak_p95 | peak_max | bias | wave_sup_mean
+data/pressure-harmonics/analysis/derived/ties.csv,21,grid | case | phase | earliest | pred | exact_ties | numeric_ties | common_step | prefix_sup | exact_match | same_maximum | same_numerical_max | earliest_numeric | winner_time | alt_time | equal_lags | amplitude_loss | lag075_peak | lag150_peak | lag075_time | lag150_time
+data/pressure-harmonics/analysis/derived/validation.csv,5,kind | grid | case | error | tolerance
+data/operator-verification/contact_modes.csv,8,resistance | fluid_cells | wall_cells | mode | analytic_rate | fv_rate | relative_error | constant_mode_residual
+data/pulsating-contact/analysis/direct-responses/scores/choices.csv,16,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | model | best | selected | exact | loss | mean_are
+data/pulsating-contact/analysis/direct-responses/scores/interactions.csv,19,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | observable | interaction | predicted | pulsatile_retained_fraction | steady_retained_fraction | fractional_difference | predicted_fractional_difference | fine_minus_main_abs | resolved_on_two_grids
+data/pulsating-contact/analysis/direct-responses/scores/mesh.csv,14,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | main_choice | fine_choice | main_choice_loss_on_fine | max_relative_peak_change
+data/pulsating-contact/analysis/direct-responses/scores/pulses.csv,18,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | model | lag | direct | predicted | signed_error | time_ref | time_hat | waveform_error
+data/pulsating-contact/analysis/direct-responses/scores/verification.csv,12,grid | case | width | period | rotation | capacity | resistance | steady | anchor | kind | error | tolerance
+data/pulsating-contact/analysis/direct-responses/scores/window.csv,17,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | best_3 | best_6 | old_choice_loss | peak_gain_3_to_6 | best_two_relative_gap | last_two_samples | after_3
+data/pulsating-contact/analysis/derived/choices.csv,16,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | model | best | selected | exact | loss | mean_are
+data/pulsating-contact/analysis/derived/interactions.csv,19,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | observable | interaction | predicted | pulsatile_retained_fraction | steady_retained_fraction | fractional_difference | predicted_fractional_difference | fine_minus_main_abs | resolved_on_two_grids
+data/pulsating-contact/analysis/derived/lobe.csv,8,grid | case | phase | model | lag | sign_flip | gap | e
+data/pulsating-contact/analysis/derived/mesh.csv,14,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | main_choice | fine_choice | main_choice_loss_on_fine | max_relative_peak_change
+data/pulsating-contact/analysis/derived/pulses.csv,18,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | model | lag | direct | predicted | signed_error | time_ref | time_hat | waveform_error
+data/pulsating-contact/analysis/derived/verification.csv,12,grid | case | width | period | rotation | capacity | resistance | steady | anchor | kind | error | tolerance
+data/pulsating-contact/analysis/derived/window.csv,17,grid | case | width | period | rotation | capacity | resistance | steady | anchor | phase | best_3 | best_6 | old_choice_loss | peak_gain_3_to_6 | best_two_relative_gap | last_two_samples | after_3
+data/figures/selected_contrasts.csv,6,flux | group | against | difference | low | high
+data/figures/selected_costs.csv,4,flux | group | method | cost
+data/refinement-and-control/periodic.csv,9,case | variant | grid | bias | mae | over | fp | fn | n
+data/refinement-and-control/stationary_margins.csv,10,R | c | k | split | peak_f | peak_margin | peak_mesh_shift | single_peak_f | single_peak_margin | single_peak_mesh_shift
+data/refinement-and-control/velocity_shape.csv,3,case | maximum | rms

@@ -1,0 +1,25 @@
+{
+  "peak_age": {
+    "n": 288,
+    "median": 0.0,
+    "mean": 0.0028211805555555555,
+    "max": 0.578125,
+    "within_one_sample": 287,
+    "at_window_end": 0
+  },
+  "-1": {
+    "hits": 17,
+    "mean_regret": 0.013388249454984066,
+    "max_regret": 0.07716032892763025
+  },
+  "0": {
+    "hits": 32,
+    "mean_regret": 0.0,
+    "max_regret": 0.0
+  },
+  "1": {
+    "hits": 21,
+    "mean_regret": 0.008641884612796844,
+    "max_regret": 0.0744534814219533
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "rows": [
+    {
+      "id": "R-4_target0",
+      "R": -4,
+      "target": 0.2231,
+      "achieved": true,
+      "angle": 0.8677961994680867,
+      "P64": 0.2231,
+      "P32": 0.22382991012200212,
+      "guard": 0.0014598202440042618,
+      "decision": -1,
+      "file": "R-4_target0.npz",
+      "sha": "362789205b7df542af508fc99b62c3513762f65fedb2633f0b3c93e0245c2561"
+    },
+    {
+      "id": "R-4_target1",
+      "R": -4,
+      "target": 0.22885,
+      "achieved": true,
+      "angle": 0.8363281502469133,
+      "P64": 0.22884999999999714,
+      "P32": 0.22948258471328395,
+      "guard": 0.0012651694265736202,
+      "decision": 0,
+      "file": "R-4_target1.npz",
+      "sha": "d1d7f4fa5c635b7d7570237fd84940393518c3f7ea8bf0f3341a9896a110a85d"
+    },
+    {
+      "id": "R-4_target2",
+      "R": -4,
+      "target": 0.23115,
+      "achieved": true,
+      "angle": 0.824418537299935,
+      "P64": 0.23114999999999997,
+      "P32": 0.23174737634458706,
+      "guard": 0.0011947526891741833,
+      "decision": 0,
+      "file": "R-4_target2.npz",
+      "sha": "71048af7c7afef706354a9071effcc9fcbffe5a2c409d4742bebad5f029c8681"
+    },
+    {
+      "id": "R-4_target3",
+      "R": -4,
+      "target": 0.23690000000000003,
+      "achieved": true,
+      "angle": 0.7960771091355813,
+      "P64": 0.23690000000000003,
+      "P32": 0.23742351244883106,
+      "guard": 0.0010470248976620633,
+      "decision": 1,
+      "file": "R-4_target3.npz",
+      "sha": "3dc1410e9b429a0896494b6bf48e38c9ef18c3c9ed4b52106c4e7fe4194db4f3"
+    },
+    {
+      "id": "R+4_target0",
+      "R": 4,
+      "target": 0.2231,
+      "achieved": true,
+      "angle": 0.8154322105040005,
+      "P64": 0.22310000000000002,
+      "P32": 0.2234537027185042,
+      "guard": 0.001,
+      "decision": -1,
+      "file": "R+4_target0.npz",
+      "sha": "c8f2115d77ff4220b4e20ddda839df8defc06cc6b723189fb105e20f93757653"
+    },
+    {
+      "id": "R+4_target1",
+      "R": 4,
+      "target": 0.22885,
+      "achieved": true,
+      "angle": 0.7879190218982338,
+      "P64": 0.2288500000000007,
+      "P32": 0.22915460471008894,
+      "guard": 0.001,
+      "decision": -1,
+      "file": "R+4_target1.npz",
+      "sha": "98be65a6e10bfb335d5073e48cd66b9247864576a4f651d7991777ac74832729"
+    },
+    {
+      "id": "R+4_target2",
+      "R": 4,
+      "target": 0.23115,
+      "achieved": true,
+      "angle": 0.7771663686540977,
+      "P64": 0.23115000000000036,
+      "P32": 0.23145275838846643,
+      "guard": 0.001,
+      "decision": 1,
+      "file": "R+4_target2.npz",
+      "sha": "aeafbc504bc56da35b1716cbbf709cd7eaab5fe6ec25d6ff1ebc5368213f3ec3"
+    },
+    {
+      "id": "R+4_target3",
+      "R": 4,
+      "target": 0.23690000000000003,
+      "achieved": true,
+      "angle": 0.7498675174636098,
+      "P64": 0.23690000000000005,
+      "P32": 0.23720728617675857,
+      "guard": 0.001,
+      "decision": 1,
+      "file": "R+4_target3.npz",
+      "sha": "7808e75d9567bf6c59f11765d5e4d61383ad87cc0179e8adf11e84f46b67e019"
+    }
+  ],
+  "files": {
+    "near/protocol.md": "306991e4ca93a01621d5feda75ad5dfb8ecdd4bebdbe09ffdcecd3be1c3acb6a",
+    "near/stress.py": "755b5dc65c5e07a21a4437946a3eaf261b8ea305a264a7673fdcf53e4b5e01aa",
+    "code/design.py": "da4a0eae28f38731c44d29978c50821f74e28cee2f633d8022be08a3a4e1d8d1",
+    "code/forecast.py": "7d7d07b3216b8f7ab61d58b31fbbb4a2948c3ebb86481a0bf0fbc5281334df7d",
+    "code/mac.py": "114d0724d91fd962d3d5dd9020be33cb77e7349726d9c9fe659da74b1bac68b6",
+    "code/reference.py": "1275d3b630ba93f7603d5b35e16d85f077935f42f9357edc145f0d9b77ae49fb",
+    "code/study.py": "4917f4e3463dcec80b4cbd82e1d261c72307a56d0fe0002ac81f43812c82d8fa",
+    "code/thermal.cpp": "c60520e4a50f21d92a30fb2ddd5a2ff1f84bf78d62bc5dd96c19f6c4837524df",
+    "results/flows/A2.5_Re10_R+4_h32.npz": "6923d0b5953275e5a4367d2f142261cf965c5f692648f46abbdf0978bd88b751",
+    "results/flows/A2.5_Re10_R+4_h48.npz": "ac15a5306831324a09a6f9f88965041c1a2fd539b1314cf81a113a294960ed0c",
+    "results/flows/A2.5_Re10_R-4_h32.npz": "9b60322cbeb8976d88be42b0ec7b9fa993f91020aded3568f5ee0c3ce0fd9016",
+    "results/flows/A2.5_Re10_R-4_h48.npz": "7b3cc919208986d62407afe0fefd13a00eed60c2b65e325d312b2d0a80602d74",
+    "results/lock.json": "2c58b8ce1e3b2d3241f3aa26187d8e1c21990305f37b6425d253df2481393b23"
+  }
+}

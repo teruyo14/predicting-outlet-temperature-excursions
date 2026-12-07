@@ -1,0 +1,71 @@
+{
+  "32": {
+    "mae": 0.0027470960778137685,
+    "mape": 1.8651859497649088,
+    "max_ape": 9.600367653505216,
+    "positive": 15,
+    "lag_mae": 0.007616080874954662,
+    "tp_mae": 0.0025391549342780873,
+    "gap_mae": 0.0020080002042775213,
+    "gap_sign": 8,
+    "binary_correct": 16
+  },
+  "64": {
+    "mae": 0.0002296814854932409,
+    "mape": 0.11579802253341331,
+    "max_ape": 0.6646178238150924,
+    "positive": 12,
+    "lag_mae": 0.007191380474028869,
+    "tp_mae": 0.0004890255919989747,
+    "gap_mae": 0.00031056576437892003,
+    "gap_sign": 8,
+    "binary_correct": 16
+  },
+  "guard": {
+    "n": 80,
+    "declared": 76,
+    "deferred": 4,
+    "errors": 0,
+    "coarse_errors": 0
+  },
+  "guard23": {
+    "n": 16,
+    "declared": 16,
+    "deferred": 0,
+    "errors": 0,
+    "coarse_errors": 0
+  },
+  "covered": 16,
+  "coarse_covered": 16,
+  "guard_limits": [
+    0.001,
+    0.02935455047280089
+  ],
+  "gaps": [
+    0.03341488118037805,
+    0.21511827397735783
+  ],
+  "positive_gaps": 8,
+  "return_min": 0.9999555734857337,
+  "return_max": 1.0000170730022508,
+  "return_reconstruction_max": 8.059190012785905e-05,
+  "wave_bound_max": 0.0013473084526801772,
+  "regret_max": 7.884758337906028e-06,
+  "P_range": [
+    0.06255921355538085,
+    0.39574106489961436
+  ],
+  "exceed23": 8,
+  "best_improved": 15,
+  "coarse_medium": 0.001240509936213191,
+  "medium_fine": 0.00015292794221516415,
+  "fine_tp": 0.0010786047037585345,
+  "extended": 14,
+  "checks": 88,
+  "extended_P_change": 0.0,
+  "wall_shift": [
+    0.14443206696061994,
+    0.28051728758549965
+  ],
+  "wall_blind_mae_floor": 0.09299114305090267
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the dataset and software using the metadata below. Cite the companion article by Nozomu Fujisawa and Masaaki Kondo for the scientific results."
+type: dataset
+title: "Research data and code for Predicting outlet-temperature excursions after heat redistribution in a rotating duct with a conducting wall"
+version: "1.0.0"
+repository-code: "https://github.com/teruyo14/predicting-outlet-temperature-excursions"
+authors:
+  - family-names: Fujisawa
+    given-names: Nozomu
+    affiliation: Keio University
+keywords:
+  - conjugate heat transfer
+  - interfacial thermal resistance
+  - rotating duct
+  - pulsating flow
+  - modal projection

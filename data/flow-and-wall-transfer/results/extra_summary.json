@@ -1,0 +1,22 @@
+{
+  "capacity_absolute_floor": 0.06476464537200025,
+  "capacity_shift_range": [
+    0.1054633925478371,
+    0.16581472911457995
+  ],
+  "capacity_shift_mae": 0.001445709946540287,
+  "audit_P_relmax": 0.03124148462011056,
+  "audit_lag_diffmax": 0.005468472335849239,
+  "rank32_P_mae_noax": 0.0016453955834281261,
+  "rank64_P_mae_noax": 0.00041277064706420064,
+  "audit_rank_P_diffmax": 0.027427592787777955,
+  "shapes_P_pass": 12,
+  "shapes_lag_pass": 10,
+  "shape_P_mean": 0.032614588965335124,
+  "shape_lag_mean": 0.029350728456620807,
+  "shape_regime": 11,
+  "shape_binary": 11,
+  "shape_max_regret": 0.00021048253421274143,
+  "shape_weak_count": 2,
+  "shape_iou": 0.9730713245997089
+}

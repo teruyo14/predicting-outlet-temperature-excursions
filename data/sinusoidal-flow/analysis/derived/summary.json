@@ -1,0 +1,480 @@
+{
+  "gpu32_primary": {
+    "phase": {
+      "n": 32,
+      "correct": 32,
+      "regretmean": 0.0,
+      "regretmax": 0.0,
+      "peakmean": 0.008711773742579915,
+      "peakmax": 0.03552075191690421,
+      "wavemean": 0.01886950013831378,
+      "wavemax": 0.03981326527125898,
+      "median_abs": 0.008012027917649763,
+      "p95_abs": 0.02135001232145061,
+      "signed_mean": 0.008361786974786643,
+      "overestimates": 273,
+      "waveforms": 288
+    },
+    "shift": {
+      "n": 32,
+      "correct": 10,
+      "regretmean": 0.16448218279094134,
+      "regretmax": 0.6513640506661792,
+      "peakmean": 0.4058831711358505,
+      "peakmax": 2.0474759291097984,
+      "wavemean": 1.1107901018396849,
+      "wavemax": 3.1094421830684986,
+      "median_abs": 0.31694510394774067,
+      "p95_abs": 1.2190401146418883,
+      "signed_mean": 0.36411230086665547,
+      "overestimates": 249,
+      "waveforms": 288
+    },
+    "mean": {
+      "n": 32,
+      "correct": 4,
+      "regretmean": 0.12584168160864978,
+      "regretmax": 0.5896746914667258,
+      "peakmean": 0.24113042941995713,
+      "peakmax": 0.5179423892439232,
+      "wavemean": 0.5318858009679048,
+      "wavemax": 0.9961845910623544,
+      "median_abs": 0.22868485960899052,
+      "p95_abs": 0.4670091865675596,
+      "signed_mean": -0.16717784709215955,
+      "overestimates": 53,
+      "waveforms": 288
+    },
+    "discharge": {
+      "n": 32,
+      "correct": 30,
+      "regretmean": 0.0005026699737353223,
+      "regretmax": 0.008222357161901228,
+      "peakmean": 0.010978622902641214,
+      "peakmax": 0.035834090410186224,
+      "wavemean": 0.024245910849229058,
+      "wavemax": 0.05408254284933401,
+      "median_abs": 0.008456663956553832,
+      "p95_abs": 0.02824188258259426,
+      "signed_mean": 0.008792820878094201,
+      "overestimates": 243,
+      "waveforms": 288
+    },
+    "lobes": {
+      "certified": 258,
+      "switches": 3,
+      "max_switch_margin": 0.010141719359698681
+    },
+    "pulse_age": {
+      "n": 288,
+      "within": 285,
+      "mean": 0.008138020833333334,
+      "maximum": 0.75,
+      "sign_reversals": 3
+    },
+    "offset": {
+      "-1": {
+        "n": 32,
+        "hits": 17,
+        "worst": 0.0805526202957696
+      },
+      "1": {
+        "n": 32,
+        "hits": 21,
+        "worst": 0.07393673000469603
+      }
+    },
+    "step_age": {
+      "within": 31,
+      "n": 32,
+      "ordered": 16,
+      "ties": 0,
+      "pairs": 16
+    },
+    "mesh": {
+      "changed": 0,
+      "mean": 0.0070338341300054735,
+      "maximum": 0.019296613241408786
+    }
+  },
+  "gpu32_all": {
+    "phase": {
+      "n": 128,
+      "correct": 127,
+      "regretmean": 8.826514191392562e-06,
+      "regretmax": 0.001129793816498248,
+      "peakmean": 0.008598052343058108,
+      "peakmax": 0.03552075191690421,
+      "wavemean": 0.018842485662898117,
+      "wavemax": 0.04083377641068831,
+      "median_abs": 0.007904255993008327,
+      "p95_abs": 0.020816909508731034,
+      "signed_mean": 0.008287296426214265,
+      "overestimates": 1091,
+      "waveforms": 1152
+    },
+    "shift": {
+      "n": 128,
+      "correct": 34,
+      "regretmean": 0.1537503869107384,
+      "regretmax": 0.6770805481791669,
+      "peakmean": 0.4044674396837083,
+      "peakmax": 2.1242354113328386,
+      "wavemean": 1.1069591070934675,
+      "wavemax": 3.1811907404345927,
+      "median_abs": 0.3072814713596491,
+      "p95_abs": 1.1956031026016953,
+      "signed_mean": 0.3619784292291015,
+      "overestimates": 1005,
+      "waveforms": 1152
+    },
+    "mean": {
+      "n": 128,
+      "correct": 16,
+      "regretmean": 0.1358926795650982,
+      "regretmax": 0.5896746914667258,
+      "peakmean": 0.2396309765116239,
+      "peakmax": 0.5346854008384327,
+      "wavemean": 0.5318429419653269,
+      "wavemax": 0.9961845910623544,
+      "median_abs": 0.23375117746975127,
+      "p95_abs": 0.4657892897858958,
+      "signed_mean": -0.16793421703257863,
+      "overestimates": 230,
+      "waveforms": 1152
+    },
+    "discharge": {
+      "n": 128,
+      "correct": 125,
+      "regretmean": 0.00018562074596019298,
+      "regretmax": 0.008222357161901228,
+      "peakmean": 0.011054499709545968,
+      "peakmax": 0.03708521598716079,
+      "wavemean": 0.02421529397643832,
+      "wavemax": 0.05408254284933401,
+      "median_abs": 0.008623137026295215,
+      "p95_abs": 0.028653220363184604,
+      "signed_mean": 0.00871549805125201,
+      "overestimates": 974,
+      "waveforms": 1152
+    },
+    "lobes": {
+      "certified": 1036,
+      "switches": 13,
+      "max_switch_margin": 0.016697883460320195
+    },
+    "pulse_age": {
+      "n": 1152,
+      "within": 1139,
+      "mean": 0.009765625,
+      "maximum": 1.265625,
+      "sign_reversals": 13
+    },
+    "offset": {
+      "-1": {
+        "n": 128,
+        "hits": 80,
+        "worst": 0.21119061094860092
+      },
+      "1": {
+        "n": 128,
+        "hits": 78,
+        "worst": 0.09436655512812919
+      }
+    },
+    "step_age": {
+      "within": 127,
+      "n": 128,
+      "ordered": 63,
+      "ties": 1,
+      "pairs": 64
+    },
+    "mesh": {
+      "changed": 0,
+      "mean": 0.006952103744336481,
+      "maximum": 0.019296613241408786
+    }
+  },
+  "gpu48_primary": {
+    "phase": {
+      "n": 32,
+      "correct": 32,
+      "regretmean": 0.0,
+      "regretmax": 0.0,
+      "peakmean": 0.010072189709327177,
+      "peakmax": 0.04047039503478337,
+      "wavemean": 0.022011358357591295,
+      "wavemax": 0.04651557240783739,
+      "median_abs": 0.008764383917068583,
+      "p95_abs": 0.024507175754411754,
+      "signed_mean": 0.009697845142327072,
+      "overestimates": 274,
+      "waveforms": 288
+    },
+    "shift": {
+      "n": 32,
+      "correct": 10,
+      "regretmean": 0.1646899513685553,
+      "regretmax": 0.6517736419620541,
+      "peakmean": 0.40756137647622737,
+      "peakmax": 2.0522214482172028,
+      "wavemean": 1.1122018342470965,
+      "wavemax": 3.113909496165248,
+      "median_abs": 0.3190300847533993,
+      "p95_abs": 1.2276782063552305,
+      "signed_mean": 0.3660204083622596,
+      "overestimates": 249,
+      "waveforms": 288
+    },
+    "mean": {
+      "n": 32,
+      "correct": 4,
+      "regretmean": 0.12591561873354273,
+      "regretmax": 0.5905005385617804,
+      "peakmean": 0.24074381750421223,
+      "peakmax": 0.5174809708404912,
+      "wavemean": 0.5318281431132503,
+      "wavemax": 0.9962099448201944,
+      "median_abs": 0.228248951164782,
+      "p95_abs": 0.46653801133884676,
+      "signed_mean": -0.1660167676644828,
+      "overestimates": 53,
+      "waveforms": 288
+    },
+    "discharge": {
+      "n": 32,
+      "correct": 30,
+      "regretmean": 0.0005260835589369767,
+      "regretmax": 0.008525827625797344,
+      "peakmean": 0.0121091680512283,
+      "peakmax": 0.04047438448632003,
+      "wavemean": 0.026668531568360857,
+      "wavemax": 0.055411381420989045,
+      "median_abs": 0.008987202575375539,
+      "p95_abs": 0.031177592907720392,
+      "signed_mean": 0.010129978661633161,
+      "overestimates": 249,
+      "waveforms": 288
+    },
+    "lobes": {
+      "certified": 256,
+      "switches": 4,
+      "max_switch_margin": 0.013454113231353275
+    },
+    "pulse_age": {
+      "n": 288,
+      "within": 284,
+      "mean": 0.010796440972222222,
+      "maximum": 0.75,
+      "sign_reversals": 4
+    },
+    "offset": {
+      "-1": {
+        "n": 32,
+        "hits": 17,
+        "worst": 0.08174550845005901
+      },
+      "1": {
+        "n": 32,
+        "hits": 21,
+        "worst": 0.07312552101826064
+      }
+    },
+    "step_age": {
+      "within": 31,
+      "n": 32,
+      "ordered": 16,
+      "ties": 0,
+      "pairs": 16
+    },
+    "mesh": {
+      "changed": 0,
+      "mean": 0.00138660397701034,
+      "maximum": 0.0047798589344700505
+    }
+  },
+  "gpu48_all": {
+    "phase": {
+      "n": 128,
+      "correct": 126,
+      "regretmean": 3.06251102243681e-05,
+      "regretmax": 0.002801711715901156,
+      "peakmean": 0.009970598360245065,
+      "peakmax": 0.04047039503478337,
+      "wavemean": 0.021980501288081253,
+      "wavemax": 0.04745170570859515,
+      "median_abs": 0.009070122139319656,
+      "p95_abs": 0.024123322823561662,
+      "signed_mean": 0.009640720463444124,
+      "overestimates": 1094,
+      "waveforms": 1152
+    },
+    "shift": {
+      "n": 128,
+      "correct": 34,
+      "regretmean": 0.15395077407632224,
+      "regretmax": 0.6778714521551952,
+      "peakmean": 0.4062081990458793,
+      "peakmax": 2.1285193010881134,
+      "wavemean": 1.1083599788278649,
+      "wavemax": 3.1850917924951268,
+      "median_abs": 0.308505889129646,
+      "p95_abs": 1.1987844051114092,
+      "signed_mean": 0.36390880113653157,
+      "overestimates": 1007,
+      "waveforms": 1152
+    },
+    "mean": {
+      "n": 128,
+      "correct": 16,
+      "regretmean": 0.1360447086933348,
+      "regretmax": 0.5905005385617804,
+      "peakmean": 0.23929906443335103,
+      "peakmax": 0.53446156046878,
+      "wavemean": 0.5317897699005149,
+      "wavemax": 0.9962099448201944,
+      "median_abs": 0.23252720282216763,
+      "p95_abs": 0.4648627489578229,
+      "signed_mean": -0.16676263048512385,
+      "overestimates": 231,
+      "waveforms": 1152
+    },
+    "discharge": {
+      "n": 128,
+      "correct": 124,
+      "regretmean": 0.00022638006904880225,
+      "regretmax": 0.009340263236362278,
+      "peakmean": 0.01220917081687373,
+      "peakmax": 0.04077293905909284,
+      "wavemean": 0.026629587955539696,
+      "wavemax": 0.055411381420989045,
+      "median_abs": 0.00957284861561693,
+      "p95_abs": 0.03146188944463233,
+      "signed_mean": 0.010070334788104,
+      "overestimates": 998,
+      "waveforms": 1152
+    },
+    "lobes": {
+      "certified": 1019,
+      "switches": 15,
+      "max_switch_margin": 0.020457084689870092
+    },
+    "pulse_age": {
+      "n": 1152,
+      "within": 1137,
+      "mean": 0.011542426215277778,
+      "maximum": 1.265625,
+      "sign_reversals": 15
+    },
+    "offset": {
+      "-1": {
+        "n": 128,
+        "hits": 80,
+        "worst": 0.2123935700103161
+      },
+      "1": {
+        "n": 128,
+        "hits": 79,
+        "worst": 0.09299633347640834
+      }
+    },
+    "step_age": {
+      "within": 127,
+      "n": 128,
+      "ordered": 63,
+      "ties": 1,
+      "pairs": 64
+    },
+    "mesh": {
+      "changed": 1,
+      "mean": 0.0013997504612288112,
+      "maximum": 0.0047798589344700505
+    }
+  },
+  "audit": {
+    "zip_sha256": "e359747f130e626373b619e0ab455b47d005f98902798eb79ff6fe2c6f689633",
+    "inputs_sha256": "20912eb444ccf64ce2d90b35071a55758d9f2843dd864f3fb4b46009d24a7f06",
+    "files": 53,
+    "histories": 512,
+    "environment": {
+      "run": "b38f476a9902e5abb55e013dbff8297d51aa1726f5104e773461350c89798482",
+      "forecast_lock": "604a864822498fc57eccb998cc1ada69bc3c080ea5039035b61380e14b4d4717",
+      "secondary_lock": "4e58ab727c07815f95290eb8fc6055f1a078a414e68c94f78eb49669abdea155",
+      "implementation": {
+        "close_peaks.py": "3c1bb58c1e5ce95c952d2f8e37eff1ceff0971ca43afc44fd18ae4efe5e83580",
+        "direct.cpp": "d681cc0c64076e483c7756e0923d48892492249d6701e673bb1e4f2a83d04c93",
+        "discharge.py": "ce521396d259688b2a72909216cf076a3093bd4a38dddb90273866fa5bb1ec9c",
+        "first_arrival.py": "3bc94bf5f1749428d6d4d17c4183903da8c9e66ce48443fbf5348095ff3cc064",
+        "gpu.py": "2a380f1ecc3cdd1684578f411c23699633507de096c9b2b3a96a66121358193f",
+        "kernels.cu": "7251288cb3dc39db9e45b4a996f3f4c71603c9a21e89c097fca2df5e479fe7fe",
+        "mac.py": "114d0724d91fd962d3d5dd9020be33cb77e7349726d9c9fe659da74b1bac68b6",
+        "orbit.py": "f6a033f885c84b5d29b10a8b5e63ab1daabfb3914cde97c205c2cb1889fb6a99",
+        "phase_resolution.py": "0d62b1575c9e0c9924959672d0b0234a6016a53888c4538cf5487ffe393d7e4b",
+        "plot_phase.py": "57e3cb5d4dd52934676f943fafdb2558f0370f2634ddae91b66d388a3fce3c11",
+        "predict.py": "656878cf07d1440907dcdb24fd4005ebcb443725c234281f4a8cc0abf5fb415b",
+        "reference.py": "d9554a8a2003d50f5c9daa2494e1fb727a9ff6818b5b44be1ea2966d162f926e",
+        "run_colab.py": "cfc56c67600d528b499b14529ba858d4c37a6723428c2545fe364d2938701821",
+        "score.py": "e188df4da81122af80a67366bb314db7c6773fbd5d3807db0ab4d707ce8327c0",
+        "ties.py": "833246d4a62515850be9939cceedf6d25c389cc52c26de04527338f08d80ffa4"
+      },
+      "grids": {
+        "coarse": [
+          12,
+          60,
+          3,
+          24,
+          96,
+          64,
+          128
+        ],
+        "medium": [
+          20,
+          100,
+          5,
+          24,
+          96,
+          128,
+          256
+        ],
+        "gpu32": [
+          32,
+          160,
+          8,
+          32,
+          128,
+          128,
+          384
+        ],
+        "gpu48": [
+          48,
+          240,
+          12,
+          48,
+          192,
+          256,
+          512
+        ]
+      },
+      "device": "Tesla T4",
+      "python": "3.13.16",
+      "cupy": "14.0.1",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "runtime": 13000,
+      "driver": 13000,
+      "parity_max_abs": 1.942890293094024e-16,
+      "session_seconds": 1170.124804291,
+      "histories": 512
+    },
+    "validation": {
+      "identity_max_abs": {
+        "gpu32": 8.326672684688674e-17,
+        "gpu48": 8.326672684688674e-17
+      },
+      "native_overlap_max_abs": 1.7763568394002505e-15,
+      "native_tolerance": 3e-08,
+      "identity_tolerance": 3e-09,
+      "passed": true
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "input_sha": "d7cb016bb0043c560613c72047b67b062d5088ba27ba3a34fd5ad0be074577c3",
+  "output_sha": "76afd901125ca42cdc1809d6f914cc1d9cb4761350d59eb8231e7fb328c6c654",
+  "members": 1292,
+  "histories": 12800,
+  "samples": 193,
+  "anchors": [
+    "A2_P1_Re9_E20_H0_R-4",
+    "A4_P2_Re15_E20_H0_R+4"
+  ],
+  "environment": {
+    "device": "Tesla T4",
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "cupy": "14.0.1",
+    "driver": 13000,
+    "runtime": 13000,
+    "histories": 12800,
+    "session_seconds": 25560.221774546,
+    "forecast_sha256": "25e292f929b74c480d3fbae5d4d95fece28d1d9b7b9111de505c373d83332077",
+    "run": "072d820dc94d13902c9d3c2da182fa94d29bc07ca0413d67a05e01e75da28836",
+    "validation_passed": true
+  },
+  "counterexample": [
+    {
+      "grid": "gpu32",
+      "rotation": "-4",
+      "dense_first": 0.9453125,
+      "sampled_first": 0.9375,
+      "gpu_cpu_diff": 1.3183898417423734e-15
+    },
+    {
+      "grid": "gpu32",
+      "rotation": "+4",
+      "dense_first": 0.9296875,
+      "sampled_first": 0.921875,
+      "gpu_cpu_diff": 1.1379786002407855e-15
+    },
+    {
+      "grid": "gpu48",
+      "rotation": "-4",
+      "dense_first": 0.9453125,
+      "sampled_first": 0.9375,
+      "gpu_cpu_diff": null
+    },
+    {
+      "grid": "gpu48",
+      "rotation": "+4",
+      "dense_first": 0.9296875,
+      "sampled_first": 0.921875,
+      "gpu_cpu_diff": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "kind": "host_kernel_replay",
+  "max_error": 1.249000902703301e-16,
+  "tolerance": 3e-08,
+  "passed": true
+}

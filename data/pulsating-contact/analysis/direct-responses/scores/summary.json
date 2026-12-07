@@ -1,0 +1,74 @@
+{
+  "gpu32": {
+    "material_phase": {
+      "phase_material_cases": 512,
+      "exact": 472,
+      "within_1pct": 507,
+      "worst_loss": 0.018337411690948713,
+      "mean_abs_relative_amplitude_error": 0.015847988733834403
+    },
+    "perfect_contact": {
+      "phase_material_cases": 512,
+      "exact": 372,
+      "within_1pct": 417,
+      "worst_loss": 0.5426116736414512,
+      "mean_abs_relative_amplitude_error": 0.7172849817841223
+    },
+    "initial_phase": {
+      "phase_material_cases": 512,
+      "exact": 73,
+      "within_1pct": 89,
+      "worst_loss": 0.8672617772153076,
+      "mean_abs_relative_amplitude_error": 1.418361196131356
+    },
+    "steady": {
+      "phase_material_cases": 512,
+      "exact": 75,
+      "within_1pct": 121,
+      "worst_loss": 0.8407066529100018,
+      "mean_abs_relative_amplitude_error": 0.3244554548078597
+    },
+    "interaction": {
+      "n": 512,
+      "min": -0.5158307010060033,
+      "max": 0.3092278604822504,
+      "resolved": null
+    }
+  },
+  "gpu48": {
+    "material_phase": {
+      "phase_material_cases": 256,
+      "exact": 231,
+      "within_1pct": 253,
+      "worst_loss": 0.021342700811117665,
+      "mean_abs_relative_amplitude_error": 0.01711053844393668
+    },
+    "perfect_contact": {
+      "phase_material_cases": 256,
+      "exact": 172,
+      "within_1pct": 203,
+      "worst_loss": 0.3427853525897966,
+      "mean_abs_relative_amplitude_error": 0.7188234377733227
+    },
+    "initial_phase": {
+      "phase_material_cases": 256,
+      "exact": 37,
+      "within_1pct": 48,
+      "worst_loss": 0.867311481671224,
+      "mean_abs_relative_amplitude_error": 1.408891446599002
+    },
+    "steady": {
+      "phase_material_cases": 256,
+      "exact": 37,
+      "within_1pct": 65,
+      "worst_loss": 0.8409497586430688,
+      "mean_abs_relative_amplitude_error": 0.32381203821658866
+    },
+    "interaction": {
+      "n": 256,
+      "min": -0.5165183000282856,
+      "max": 0.3093592907787815,
+      "resolved": 238
+    }
+  }
+}

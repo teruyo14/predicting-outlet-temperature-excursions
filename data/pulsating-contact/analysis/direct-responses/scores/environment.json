@@ -1,0 +1,19 @@
+{
+  "device": "Tesla T4",
+  "driver": 13000,
+  "cuda": 13000,
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "cupy": "14.0.1",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "preflight": {
+    "kind": "gpu_preflight",
+    "max_error": 1.942890293094024e-16,
+    "tolerance": 3e-08,
+    "passed": true
+  },
+  "this_session_seconds": 64847.381619297004,
+  "run": "2051efa7e79424a1cdb1bf06c655c8baace5d335eaa788d8c64bdb6930e86db1",
+  "histories": 12320,
+  "validation_passed": true
+}

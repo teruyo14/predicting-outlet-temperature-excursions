@@ -1,0 +1,10 @@
+{
+  "bank_error": 5.551115123125783e-17,
+  "rollouts": 40,
+  "action_error": 4.385380947269368e-15,
+  "temp_error": 6.8833827526759706e-15,
+  "training_updates": 480,
+  "accepted": 455,
+  "max_checkpoint_error": 0.0,
+  "checkpoints": 60
+}

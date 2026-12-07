@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+/.venv/
+/results/
+/paper/
+/reference/
+*.tex
+*.bib
+*.pdf
+*.docx

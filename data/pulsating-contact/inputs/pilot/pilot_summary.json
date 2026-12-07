@@ -1,0 +1,95 @@
+{
+  "forecast_lock": "0be2d0c7179d491d8aeb14b484978ed7929dc26e2c8038f236b8ce13c3360cee",
+  "histories": 48,
+  "pulse_comparisons": 36,
+  "groups": [
+    {
+      "grid": "coarse",
+      "phase": 0,
+      "direct": {
+        "P_steady_0": 0.1264690083562962,
+        "P_steady_resistive": 0.047207812519750855,
+        "P_pulse_0": 0.1956624533750481,
+        "P_pulse_resistive": 0.08680795623338342,
+        "interaction": -0.2339964683027107,
+        "attenuation_steady": 0.626724261277086,
+        "attenuation_pulsatile": 0.5563382001196269
+      },
+      "forecast": {
+        "P_steady_0": 0.12913497684641628,
+        "P_steady_resistive": 0.04829923971612593,
+        "P_pulse_0": 0.19985820576207547,
+        "P_pulse_resistive": 0.08804738037594662,
+        "interaction": -0.23986598373481732,
+        "attenuation_steady": 0.6259786395937522,
+        "attenuation_pulsatile": 0.5594507614024911
+      }
+    },
+    {
+      "grid": "coarse",
+      "phase": 8,
+      "direct": {
+        "P_steady_0": 0.1264690083562962,
+        "P_steady_resistive": 0.047207812519750855,
+        "P_pulse_0": 0.1428638113581026,
+        "P_pulse_resistive": 0.08986952977804061,
+        "interaction": 0.2076944747007314,
+        "attenuation_steady": 0.626724261277086,
+        "attenuation_pulsatile": 0.370942655640248
+      },
+      "forecast": {
+        "P_steady_0": 0.12913497684641628,
+        "P_steady_resistive": 0.04829923971612593,
+        "P_pulse_0": 0.14462748311547724,
+        "P_pulse_resistive": 0.0905614659815499,
+        "interaction": 0.20730030430253585,
+        "attenuation_steady": 0.6259786395937522,
+        "attenuation_pulsatile": 0.37382948226208523
+      }
+    },
+    {
+      "grid": "medium",
+      "phase": 0,
+      "direct": {
+        "P_steady_0": 0.12761010248657484,
+        "P_steady_resistive": 0.0478219878580651,
+        "P_pulse_0": 0.19751928072099084,
+        "P_pulse_resistive": 0.08769179448456262,
+        "interaction": -0.23539963547226808,
+        "attenuation_steady": 0.6252492010724919,
+        "attenuation_pulsatile": 0.5560342556713077
+      },
+      "forecast": {
+        "P_steady_0": 0.12913497684641628,
+        "P_steady_resistive": 0.04829923971612593,
+        "P_pulse_0": 0.19985820576207547,
+        "P_pulse_resistive": 0.08804738037594662,
+        "interaction": -0.23986598373481732,
+        "attenuation_steady": 0.6259786395937522,
+        "attenuation_pulsatile": 0.5594507614024911
+      }
+    },
+    {
+      "grid": "medium",
+      "phase": 8,
+      "direct": {
+        "P_steady_0": 0.12761010248657484,
+        "P_steady_resistive": 0.0478219878580651,
+        "P_pulse_0": 0.14267083894706334,
+        "P_pulse_resistive": 0.09074128832813481,
+        "interaction": 0.21831001987097426,
+        "attenuation_steady": 0.6252492010724919,
+        "attenuation_pulsatile": 0.3639815326115555
+      },
+      "forecast": {
+        "P_steady_0": 0.12913497684641628,
+        "P_steady_resistive": 0.04829923971612593,
+        "P_pulse_0": 0.14462748311547724,
+        "P_pulse_resistive": 0.0905614659815499,
+        "interaction": 0.20730030430253585,
+        "attenuation_steady": 0.6259786395937522,
+        "attenuation_pulsatile": 0.37382948226208523
+      }
+    }
+  ]
+}
